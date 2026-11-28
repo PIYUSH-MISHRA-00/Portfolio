@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-11-28T14:20:20.049Z",
+ "syncedAt": "2026-11-28T22:51:55.594Z",
  "profile": {
   "login": "PIYUSH-MISHRA-00",
   "name": "PIYUSH MISHRA",
@@ -13,7 +13,7 @@
  "stats": {
   "projects": 97,
   "flagships": 16,
-  "commitsByMe": 4351,
+  "commitsByMe": 4352,
   "stars": 69,
   "roles": 9,
   "orgs": 2,
@@ -2499,25 +2499,25 @@
    "license": null,
    "stars": 0,
    "forks": 0,
-   "commits": 285,
+   "commits": 286,
    "createdAt": "2023-03-30T11:31:18Z",
-   "pushedAt": "2026-11-28T00:35:52Z",
+   "pushedAt": "2026-11-28T14:20:21Z",
    "isArchived": false,
    "isOrg": false,
    "org": null,
    "roles": [
     "devops-engineer",
-    "fullstack-developer"
+    "automation-engineer"
    ],
-   "headline": "Self-maintaining portfolio site generated via GitHub Actions",
-   "what": "A static site that lists all public, non-fork repositories and displays AI-written recruiter narratives. A GitHub Action runs nightly (or on push) to query GitHub, call a free-tier LLM, and write the results to data/portfolio.json, which the site renders using TypeScript, JavaScript and CSS. Local development uses the gh CLI for reliable API calls.",
-   "why": "Keeps a developer’s portfolio current without manual edits, reducing drift between code activity and public presentation.",
-   "impact": "Shows end-to-end automation of CI/CD pipelines and full-stack static-site generation.",
+   "headline": "Self-maintaining developer portfolio generated via GitHub Actions",
+   "what": "A static site displays a JSON file of project narratives. A GitHub Action scans all public, non-fork repositories, calls a free OpenAI-compatible model to write recruiter-facing summaries, and commits the results to data/portfolio.json. The site, built with TypeScript, JavaScript and CSS, reads that file and renders a role-first project list with a command-palette search.",
+   "why": "Manual updates to a portfolio are time-consuming; this pipeline keeps the page current automatically after each push. It also centralises project narratives for consistent recruiter presentation.",
+   "impact": "Shows end-to-end CI pipeline design, API integration, and static-site generation with TypeScript.",
    "highlights": [
     "GitHub Action fetches repos and writes JSON",
-    "LLM generates recruiter-facing narratives",
-    "Command palette with fuzzy search over projects",
-    "Role-first organization of project sections"
+    "LLM-driven narrative generation",
+    "Role-first project organization",
+    "Fuzzy-search command palette"
    ],
    "tech": [
     "TypeScript",
@@ -2525,13 +2525,13 @@
     "CSS",
     "GitHub Actions",
     "GitHub CLI",
+    "OpenAI-compatible LLM APIs",
     "Node.js",
-    "OpenAI-compatible API",
     "npm"
    ],
    "signal": "flagship",
    "enrichedBy": "ai",
-   "contentHash": "7a70c1f632bd169c",
+   "contentHash": "5298a4b80b6ac0a7",
    "primaryRole": "devops-engineer"
   },
   {
