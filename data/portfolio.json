@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-11-29T14:23:34.032Z",
+ "syncedAt": "2026-11-29T23:12:51.173Z",
  "profile": {
   "login": "PIYUSH-MISHRA-00",
   "name": "PIYUSH MISHRA",
@@ -13,7 +13,7 @@
  "stats": {
   "projects": 97,
   "flagships": 16,
-  "commitsByMe": 4353,
+  "commitsByMe": 4354,
   "stars": 69,
   "roles": 9,
   "orgs": 2,
@@ -1695,7 +1695,7 @@
    "id": "fullstack-developer",
    "name": "Full-Stack Developer",
    "tagline": "End-to-end products, from schema to interface.",
-   "count": 33
+   "count": 32
   },
   {
    "id": "mobile-developer",
@@ -1719,7 +1719,7 @@
    "id": "automation-engineer",
    "name": "Automation Engineer",
    "tagline": "Scripts and pipelines that delete repetitive work.",
-   "count": 6
+   "count": 7
   }
  ],
  "orgs": [
@@ -2475,39 +2475,40 @@
    "license": null,
    "stars": 0,
    "forks": 0,
-   "commits": 287,
+   "commits": 288,
    "createdAt": "2023-03-30T11:31:18Z",
-   "pushedAt": "2026-11-28T22:51:56Z",
+   "pushedAt": "2026-11-29T14:23:35Z",
    "isArchived": false,
    "isOrg": false,
    "org": null,
    "roles": [
-    "fullstack-developer",
+    "automation-engineer",
     "devops-engineer"
    ],
-   "headline": "Self-maintaining developer portfolio generator",
-   "what": "A service reads every public, non-fork repository on the account, invokes a free-tier LLM to write recruiter-facing narratives, and writes the results to data/portfolio.json. The site is a static export that renders the JSON into a role-first portfolio page. It runs in a GitHub Action that also caches results and falls back to README extraction when no API key is present.",
-   "why": "Keeps a developer portfolio current without manual edits, reducing drift between code activity and public presentation.",
-   "impact": "Shows end-to-end automation of content generation, CI/CD, and static site publishing using GitHub Actions and LLM APIs.",
+   "headline": "Self-maintaining portfolio generator with GitHub Actions and LLM narratives",
+   "what": "A static site that lists all public, non-fork repositories and displays recruiter-facing narratives. A GitHub Action scans the account, calls a free-tier LLM to write the narratives, and writes them to data/portfolio.json, which the site renders. Built with TypeScript, Node.js and CSS, the workflow runs on each push or on a twice-daily schedule.",
+   "why": "Manual updates to a developer portfolio are error-prone and time-consuming; the tool keeps the portfolio current automatically.",
+   "impact": "Shows end-to-end design of CI/CD pipelines, LLM integration, and maintainable TypeScript tooling.",
    "highlights": [
-    "GitHub Action scans public repos",
+    "GitHub Action fetches public repos",
     "LLM generates recruiter narratives",
-    "Static site built from JSON data",
-    "Command palette with fuzzy search"
+    "Static site rendered from JSON data",
+    "Fuzzy-search command palette"
    ],
    "tech": [
     "TypeScript",
     "JavaScript",
     "CSS",
     "GitHub Actions",
+    "Node.js",
     "GitHub CLI",
-    "OpenAI-compatible LLM API",
+    "OpenAI-compatible LLM APIs",
     "npm"
    ],
    "signal": "flagship",
    "enrichedBy": "ai",
-   "contentHash": "78d9422d068032bd",
-   "primaryRole": "fullstack-developer"
+   "contentHash": "ba987f3a3ae9ae0c",
+   "primaryRole": "automation-engineer"
   },
   {
    "id": "ni-sh-a-char-resentment-kernel",
