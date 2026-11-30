@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-11-29T23:12:51.173Z",
+ "syncedAt": "2026-11-30T17:05:57.724Z",
  "profile": {
   "login": "PIYUSH-MISHRA-00",
   "name": "PIYUSH MISHRA",
@@ -13,16 +13,16 @@
  "stats": {
   "projects": 97,
   "flagships": 16,
-  "commitsByMe": 4354,
+  "commitsByMe": 4355,
   "stars": 69,
   "roles": 9,
   "orgs": 2,
   "yearsActive": 6,
-  "contributionsLastYear": 2435,
-  "totalCommitContributions": 1343,
-  "totalIssueContributions": 139,
+  "contributionsLastYear": 2021,
+  "totalCommitContributions": 1146,
+  "totalIssueContributions": 96,
   "totalPullRequestContributions": 0,
-  "privateContributions": 943,
+  "privateContributions": 769,
   "languages": [
    {
     "name": "Python",
@@ -1663,6 +1663,10 @@
    {
     "date": "2026-11-29",
     "contributionCount": 0
+   },
+   {
+    "date": "2026-11-30",
+    "contributionCount": 0
    }
   ]
  ],
@@ -2284,7 +2288,7 @@
    "forks": 0,
    "commits": 30,
    "createdAt": "2026-09-02T08:33:45Z",
-   "pushedAt": "2026-11-23T05:53:04Z",
+   "pushedAt": "2026-11-30T05:54:51Z",
    "isArchived": false,
    "isOrg": false,
    "org": null,
@@ -2292,14 +2296,14 @@
     "backend-engineer",
     "devops-engineer"
    ],
-   "headline": "Cross-language SDK for safe, streamed command execution",
-   "what": "Provides a single conceptual API for running OS commands and streaming processes in Python, TypeScript, Dart, Java and Kotlin. Each SDK implements the same execution model, enforces timeouts, output caps and strict error handling, and is published to its language’s package registry. A shared JSON test corpus validates identical behavior on Linux, macOS and Windows.",
-   "why": "Ecosystem-specific subprocess utilities diverge on safety, limits and error reporting, leading to bugs and security issues. The library offers a consistent, well-specified alternative for multi-language projects.",
-   "impact": "Shows ability to design and deliver a multi-language library with uniform behavior, thorough testing, and zero-dependency implementations.",
+   "headline": "Cross-language SDK for safe terminal command execution",
+   "what": "Provides a single conceptual API for running OS commands, streaming output, and enforcing limits in Python, TypeScript, Dart, Java and Kotlin. Each SDK is published to its ecosystem (PyPI, npm, pub.dev, Maven Central) and shares a common JSON-based conformance test suite run on Linux, macOS and Windows. Implementations keep runtime dependencies to zero (one coroutine library for Kotlin) and handle errors, timeouts and output caps uniformly.",
+   "why": "Standard subprocess utilities differ across languages and often expose unsafe defaults such as implicit shell execution, missing timeouts, and unbounded output buffering. The library offers a consistent, secure alternative for streaming and bounded execution across projects.",
+   "impact": "Shows ability to design, implement and publish a multi-language library with enforced behavior and comprehensive cross-platform testing.",
    "highlights": [
     "Unified API across 5 languages",
-    "Enforced timeouts and memory caps",
-    "Zero runtime dependencies (except Kotlin coroutine)",
+    "Enforced timeout and memory caps",
+    "Zero-dependency core implementations",
     "Shared conformance test suite"
    ],
    "tech": [
@@ -2314,7 +2318,7 @@
    ],
    "signal": "flagship",
    "enrichedBy": "ai",
-   "contentHash": "4037a67389c39ae2",
+   "contentHash": "47fc94d3ab40728b",
    "primaryRole": "backend-engineer"
   },
   {
@@ -2475,9 +2479,9 @@
    "license": null,
    "stars": 0,
    "forks": 0,
-   "commits": 288,
+   "commits": 289,
    "createdAt": "2023-03-30T11:31:18Z",
-   "pushedAt": "2026-11-29T14:23:35Z",
+   "pushedAt": "2026-11-29T23:12:52Z",
    "isArchived": false,
    "isOrg": false,
    "org": null,
@@ -2485,14 +2489,14 @@
     "automation-engineer",
     "devops-engineer"
    ],
-   "headline": "Self-maintaining portfolio generator with GitHub Actions and LLM narratives",
-   "what": "A static site that lists all public, non-fork repositories and displays recruiter-facing narratives. A GitHub Action scans the account, calls a free-tier LLM to write the narratives, and writes them to data/portfolio.json, which the site renders. Built with TypeScript, Node.js and CSS, the workflow runs on each push or on a twice-daily schedule.",
-   "why": "Manual updates to a developer portfolio are error-prone and time-consuming; the tool keeps the portfolio current automatically.",
-   "impact": "Shows end-to-end design of CI/CD pipelines, LLM integration, and maintainable TypeScript tooling.",
+   "headline": "Self-maintaining portfolio site generated via GitHub Actions",
+   "what": "A static portfolio site reads a JSON file produced by a GitHub Action that scans all public, non-fork repositories authored by the user. The Action aggregates repo metadata, invokes a free LLM to write recruiter-facing narratives, and commits the result to data/portfolio.json. The site renders this file with TypeScript, JavaScript and CSS, offering a role-first layout and a command-palette search.",
+   "why": "Keeping a developer portfolio current requires manual updates; this automation ensures new projects appear immediately after push. It also standardises the presentation of contributions across multiple organisations.",
+   "impact": "Demonstrates end-to-end automation of CI/CD pipelines, LLM integration, and static-site generation using TypeScript.",
    "highlights": [
-    "GitHub Action fetches public repos",
+    "GitHub Action syncs repos to JSON",
     "LLM generates recruiter narratives",
-    "Static site rendered from JSON data",
+    "Role-first project organization",
     "Fuzzy-search command palette"
    ],
    "tech": [
@@ -2500,14 +2504,14 @@
     "JavaScript",
     "CSS",
     "GitHub Actions",
-    "Node.js",
     "GitHub CLI",
-    "OpenAI-compatible LLM APIs",
-    "npm"
+    "npm",
+    "Node.js",
+    "OpenAI-compatible LLM APIs"
    ],
    "signal": "flagship",
    "enrichedBy": "ai",
-   "contentHash": "ba987f3a3ae9ae0c",
+   "contentHash": "045073c57b155400",
    "primaryRole": "automation-engineer"
   },
   {
@@ -6775,7 +6779,7 @@
    "forks": 0,
    "commits": 4,
    "createdAt": "2026-08-18T05:24:38Z",
-   "pushedAt": "2026-11-29T13:23:05Z",
+   "pushedAt": "2026-11-30T15:26:39Z",
    "isArchived": false,
    "isOrg": true,
    "org": "ni-sh-a-char",
@@ -6783,15 +6787,15 @@
     "fullstack-developer",
     "ai-engineer"
    ],
-   "headline": "Static site that lists organization repositories with AI-generated summaries",
-   "what": "It displays every public repository in the organisation and shows an AI-written description of each. The page is plain HTML, CSS and JavaScript served directly from GitHub Pages, with no framework or bundler. A daily GitHub Actions workflow calls an LLM to refresh data/repos.json and caches unchanged entries.",
-   "why": "Keeps the organisation’s project catalog current without manual edits, reducing maintenance overhead.",
-   "impact": "Shows practical integration of LLM APIs into CI pipelines while delivering a zero-build static web experience.",
+   "headline": "Static site listing org repos with AI-generated summaries",
+   "what": "A public website that lists every public repository in the organisation and shows an AI-written description for each. It is served as static HTML, CSS and JavaScript on GitHub Pages and uses a daily GitHub Actions workflow to refresh a JSON snapshot and call an LLM for new summaries.",
+   "why": "Provides an up-to-date overview of the org’s projects without manual maintenance.",
+   "impact": "Demonstrates ability to integrate CI/CD, API calls and LLM services into a static site.",
    "highlights": [
-    "AI-generated repo summaries via GitHub Actions",
-    "Static site with no build step",
-    "Fallback to cached data on rate-limit",
-    "Client-side filtering of irrelevant repos"
+    "Daily GitHub Actions workflow",
+    "Unauthenticated GitHub API fetch",
+    "LLM-generated repo summaries",
+    "No build step or bundler"
    ],
    "tech": [
     "JavaScript",
@@ -6799,13 +6803,13 @@
     "CSS",
     "GitHub Pages",
     "GitHub Actions",
-    "LLM API (Groq/OpenAI",
-    "JSON",
-    "Fetch API"
+    "GitHub REST API",
+    "LLM (Groq/OpenAI compatible)",
+    "JSON"
    ],
    "signal": "minor",
    "enrichedBy": "ai",
-   "contentHash": "0f53e193c226a1ee",
+   "contentHash": "608dbf0862516e8b",
    "primaryRole": "fullstack-developer"
   },
   {
