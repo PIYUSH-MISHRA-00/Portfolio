@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-03T18:55:06.523Z",
+ "syncedAt": "2026-12-04T14:03:28.677Z",
  "profile": {
   "login": "PIYUSH-MISHRA-00",
   "name": "PIYUSH MISHRA",
@@ -13,7 +13,7 @@
  "stats": {
   "projects": 97,
   "flagships": 16,
-  "commitsByMe": 4358,
+  "commitsByMe": 4359,
   "stars": 69,
   "roles": 9,
   "orgs": 2,
@@ -1679,6 +1679,10 @@
    {
     "date": "2026-12-03",
     "contributionCount": 0
+   },
+   {
+    "date": "2026-12-04",
+    "contributionCount": 0
    }
   ]
  ],
@@ -1723,7 +1727,7 @@
    "id": "devops-engineer",
    "name": "DevOps & Platform Engineer",
    "tagline": "Containers, images and reproducible environments.",
-   "count": 2
+   "count": 1
   },
   {
    "id": "systems-engineer",
@@ -1735,7 +1739,7 @@
    "id": "automation-engineer",
    "name": "Automation Engineer",
    "tagline": "Scripts and pipelines that delete repetitive work.",
-   "count": 6
+   "count": 7
   }
  ],
  "orgs": [
@@ -2491,25 +2495,25 @@
    "license": null,
    "stars": 0,
    "forks": 0,
-   "commits": 292,
+   "commits": 293,
    "createdAt": "2023-03-30T11:31:18Z",
-   "pushedAt": "2026-12-02T14:29:58Z",
+   "pushedAt": "2026-12-03T18:55:07Z",
    "isArchived": false,
    "isOrg": false,
    "org": null,
    "roles": [
-    "devops-engineer",
+    "automation-engineer",
     "fullstack-developer"
    ],
-   "headline": "Self-maintaining portfolio site generator",
-   "what": "A static site reads data/portfolio.json and renders a role-first portfolio. A GitHub Action scans public, non-fork repos, invokes a free LLM to write recruiter narratives, and updates the JSON file on each push. The site includes a command palette for fuzzy search and a brief mode for dense recruiter view.",
-   "why": "Keeps a personal portfolio up-to-date automatically without manual edits, and presents projects by role rather than a single title.",
-   "impact": "Demonstrates end-to-end automation of content generation, CI/CD pipelines, and full-stack web delivery.",
+   "headline": "Self-maintaining portfolio site that auto-generates project narratives",
+   "what": "A static site displays a JSON file of project narratives. A GitHub Action scans all public, non-fork repositories, calls a free LLM to write recruiter-facing descriptions, and commits the results to data/portfolio.json. The site renders the JSON with TypeScript and CSS and is hosted on GitHub Pages.",
+   "why": "Keeps a developer’s portfolio current without manual edits, reducing stale information and manual copy-pasting.",
+   "impact": "Shows end-to-end automation of CI/CD, LLM integration, and full-stack web delivery.",
    "highlights": [
-    "GitHub Action auto-syncs repositories",
-    "LLM-generated recruiter narratives",
-    "Role-first project organization",
-    "Fuzzy-search command palette"
+    "GitHub Action syncs repos to JSON",
+    "LLM writes recruiter narratives",
+    "Command palette for fuzzy search",
+    "Role-first project organization"
    ],
    "tech": [
     "TypeScript",
@@ -2517,14 +2521,14 @@
     "CSS",
     "GitHub Actions",
     "GitHub CLI",
-    "npm",
-    "LLM API (OpenAI-compatible)",
-    "Static site export"
+    "OpenAI-compatible LLM APIs",
+    "GitHub Pages",
+    "Static site generation"
    ],
    "signal": "flagship",
    "enrichedBy": "ai",
-   "contentHash": "9c55c31152a16efa",
-   "primaryRole": "devops-engineer"
+   "contentHash": "b38a1f425db4d2c0",
+   "primaryRole": "automation-engineer"
   },
   {
    "id": "ni-sh-a-char-resentment-kernel",
@@ -5190,6 +5194,71 @@
    "primaryRole": "data-scientist"
   },
   {
+   "id": "ni-sh-a-char-ni-sh-a-char",
+   "name": "ni_sh_a.char",
+   "owner": "ni-sh-a-char",
+   "nameWithOwner": "ni-sh-a-char/ni_sh_a.char",
+   "url": "https://github.com/ni-sh-a-char/ni_sh_a.char",
+   "homepage": "https://ni-sh-a-char.github.io/ni_sh_a.char/",
+   "description": "Website for the organization",
+   "topics": [],
+   "languages": [
+    {
+     "name": "JavaScript",
+     "bytes": 20577,
+     "pct": 37.3
+    },
+    {
+     "name": "CSS",
+     "bytes": 20105,
+     "pct": 36.4
+    },
+    {
+     "name": "HTML",
+     "bytes": 14553,
+     "pct": 26.3
+    }
+   ],
+   "primaryLanguage": "JavaScript",
+   "license": null,
+   "stars": 0,
+   "forks": 0,
+   "commits": 4,
+   "createdAt": "2026-08-18T05:24:38Z",
+   "pushedAt": "2026-12-04T05:13:13Z",
+   "isArchived": false,
+   "isOrg": true,
+   "org": "ni-sh-a-char",
+   "roles": [
+    "fullstack-developer",
+    "ai-engineer"
+   ],
+   "headline": "Static site listing organization repositories with AI-generated summaries",
+   "what": "A public website that lists every public repository in the organization and shows an AI-written description for each. It serves static HTML, CSS and JavaScript from GitHub Pages, loads a pre-generated data/repos.json file, then makes a single unauthenticated GitHub API request to fetch newer repos. A daily GitHub Actions workflow regenerates the JSON and calls a free LLM to write summaries for changed repositories.",
+   "why": "It gives visitors an up-to-date overview of the organization’s projects without manual maintenance, and automates content creation with AI.",
+   "impact": "Shows practical integration of CI/CD, LLM APIs, and client-side data fetching in a zero-build static site.",
+   "highlights": [
+    "AI summaries generated in GitHub Actions",
+    "Daily data refresh without a build step",
+    "Fallback to cached snapshot on rate-limit or offline",
+    "Unauthenticated GitHub API call from browser"
+   ],
+   "tech": [
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "GitHub Pages",
+    "GitHub Actions",
+    "LLM API (Groq/OpenAI",
+    "GitHub API",
+    "JSON"
+   ],
+   "signal": "solid",
+   "enrichedBy": "ai",
+   "contentHash": "2f5d3a8f019520a1",
+   "primaryRole": "fullstack-developer"
+  },
+  {
    "id": "piyush-mishra-00-movie-recommendations-system",
    "name": "Movie-Recommendations-System",
    "owner": "PIYUSH-MISHRA-00",
@@ -6758,71 +6827,6 @@
    "enrichedBy": "ai",
    "contentHash": "ca6cc6ab702351e9",
    "primaryRole": "mobile-developer"
-  },
-  {
-   "id": "ni-sh-a-char-ni-sh-a-char",
-   "name": "ni_sh_a.char",
-   "owner": "ni-sh-a-char",
-   "nameWithOwner": "ni-sh-a-char/ni_sh_a.char",
-   "url": "https://github.com/ni-sh-a-char/ni_sh_a.char",
-   "homepage": "https://ni-sh-a-char.github.io/ni_sh_a.char/",
-   "description": "Website for the organization",
-   "topics": [],
-   "languages": [
-    {
-     "name": "JavaScript",
-     "bytes": 20577,
-     "pct": 37.3
-    },
-    {
-     "name": "CSS",
-     "bytes": 20105,
-     "pct": 36.4
-    },
-    {
-     "name": "HTML",
-     "bytes": 14553,
-     "pct": 26.3
-    }
-   ],
-   "primaryLanguage": "JavaScript",
-   "license": null,
-   "stars": 0,
-   "forks": 0,
-   "commits": 4,
-   "createdAt": "2026-08-18T05:24:38Z",
-   "pushedAt": "2026-12-03T03:52:07Z",
-   "isArchived": false,
-   "isOrg": true,
-   "org": "ni-sh-a-char",
-   "roles": [
-    "fullstack-developer",
-    "ai-engineer"
-   ],
-   "headline": "Static organization website with AI-generated repository summaries",
-   "what": "A public site lists every public repository in the organisation and shows an AI-written description for each. The page is plain HTML, CSS and JavaScript, loads a snapshot JSON file, then makes a single unauthenticated GitHub API request for recent changes. A GitHub Actions workflow runs daily, regenerates the JSON and calls a free LLM to write summaries for updated repos.",
-   "why": "It gives visitors an up-to-date overview of the organisation’s projects without manual documentation effort.",
-   "impact": "Shows practical integration of LLM calls in CI and delivery of a zero-build static site.",
-   "highlights": [
-    "Static HTML/CSS/JS site",
-    "GitHub Actions workflow for daily data refresh",
-    "LLM-generated repo summaries",
-    "Offline fallback using cached JSON"
-   ],
-   "tech": [
-    "JavaScript",
-    "HTML",
-    "CSS",
-    "GitHub Pages",
-    "GitHub Actions",
-    "GitHub REST API",
-    "LLM (Groq/OpenAI compatible)",
-    "JSON"
-   ],
-   "signal": "minor",
-   "enrichedBy": "ai",
-   "contentHash": "a849b8b6942166b1",
-   "primaryRole": "fullstack-developer"
   },
   {
    "id": "ni-sh-a-char-birthdaygreet",
