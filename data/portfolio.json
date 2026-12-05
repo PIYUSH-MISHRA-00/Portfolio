@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-05T14:30:19.504Z",
+ "syncedAt": "2026-12-05T23:19:33.830Z",
  "profile": {
   "login": "PIYUSH-MISHRA-00",
   "name": "PIYUSH MISHRA",
@@ -13,7 +13,7 @@
  "stats": {
   "projects": 97,
   "flagships": 15,
-  "commitsByMe": 4361,
+  "commitsByMe": 4362,
   "stars": 69,
   "roles": 9,
   "orgs": 2,
@@ -1719,7 +1719,7 @@
    "id": "fullstack-developer",
    "name": "Full-Stack Developer",
    "tagline": "End-to-end products, from schema to interface.",
-   "count": 32
+   "count": 33
   },
   {
    "id": "mobile-developer",
@@ -1743,7 +1743,7 @@
    "id": "automation-engineer",
    "name": "Automation Engineer",
    "tagline": "Scripts and pipelines that delete repetitive work.",
-   "count": 7
+   "count": 6
   }
  ],
  "orgs": [
@@ -3694,25 +3694,25 @@
    "license": null,
    "stars": 0,
    "forks": 0,
-   "commits": 295,
+   "commits": 296,
    "createdAt": "2023-03-30T11:31:18Z",
-   "pushedAt": "2026-12-04T23:59:40Z",
+   "pushedAt": "2026-12-05T14:30:20Z",
    "isArchived": false,
    "isOrg": false,
    "org": null,
    "roles": [
-    "automation-engineer",
-    "devops-engineer"
+    "fullstack-developer",
+    "automation-engineer"
    ],
-   "headline": "Self-maintaining developer portfolio site",
-   "what": "A static site that lists all public, non-fork repositories and displays LLM-generated recruiter narratives. A GitHub Action runs nightly (or on push) to query GitHub, invoke a free-tier OpenAI-compatible model, and write the results to data/portfolio.json, which the site renders with TypeScript and CSS.",
-   "why": "Keeps the portfolio current without manual edits, ensuring new projects appear automatically for recruiters. Reduces maintenance overhead for a personal showcase.",
-   "impact": "Shows end-to-end automation of CI/CD, API integration, and static site generation using modern JavaScript tooling.",
+   "headline": "Self-maintaining portfolio site that auto-generates project narratives",
+   "what": "A static site displays a JSON file of project narratives generated from the engineer’s public repositories. A GitHub Action runs on each push, queries the GitHub API, calls a free OpenAI-compatible LLM to write recruiter-facing summaries, and writes the results to data/portfolio.json. The front-end, built with TypeScript, JavaScript and CSS, renders the data with role-first organization and a fuzzy-search command palette.",
+   "why": "Manual updates to a portfolio are time-consuming and error-prone; the tool keeps the showcase current automatically.",
+   "impact": "Demonstrates end-to-end CI automation, LLM integration, and full-stack static-site development.",
    "highlights": [
-    "GitHub Action fetches repo metadata",
-    "LLM writes recruiter-facing narratives",
-    "Static export from JSON data",
-    "Command palette with fuzzy search"
+    "GitHub Action fetches repos and triggers sync",
+    "LLM-generated recruiter narratives",
+    "Role-first project organization",
+    "Command palette for fuzzy search"
    ],
    "tech": [
     "TypeScript",
@@ -3720,14 +3720,14 @@
     "CSS",
     "GitHub Actions",
     "GitHub CLI",
-    "Node.js",
+    "OpenAI-compatible LLM APIs",
     "npm",
-    "OpenAI-compatible LLM API"
+    "JSON"
    ],
    "signal": "solid",
    "enrichedBy": "ai",
-   "contentHash": "8af9fb6d6b82f9d6",
-   "primaryRole": "automation-engineer"
+   "contentHash": "76d7c3f1b9f0670c",
+   "primaryRole": "fullstack-developer"
   },
   {
    "id": "ni-sh-a-char-touropedia",
