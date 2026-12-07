@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-06T23:27:20.989Z",
+ "syncedAt": "2026-12-07T17:13:46.917Z",
  "profile": {
   "login": "PIYUSH-MISHRA-00",
   "name": "PIYUSH MISHRA",
@@ -12,17 +12,17 @@
  },
  "stats": {
   "projects": 97,
-  "flagships": 15,
-  "commitsByMe": 4364,
+  "flagships": 16,
+  "commitsByMe": 4365,
   "stars": 69,
   "roles": 9,
   "orgs": 2,
   "yearsActive": 6,
-  "contributionsLastYear": 2021,
-  "totalCommitContributions": 1146,
-  "totalIssueContributions": 96,
+  "contributionsLastYear": 1629,
+  "totalCommitContributions": 931,
+  "totalIssueContributions": 56,
   "totalPullRequestContributions": 0,
-  "privateContributions": 769,
+  "privateContributions": 632,
   "languages": [
    {
     "name": "Python",
@@ -1663,6 +1663,10 @@
    {
     "date": "2026-12-06",
     "contributionCount": 0
+   },
+   {
+    "date": "2026-12-07",
+    "contributionCount": 0
    }
   ]
  ],
@@ -1671,7 +1675,7 @@
    "id": "ai-engineer",
    "name": "AI & LLM Engineer",
    "tagline": "Generative AI, agents, RAG and applied language models.",
-   "count": 11
+   "count": 10
   },
   {
    "id": "data-scientist",
@@ -1695,7 +1699,7 @@
    "id": "fullstack-developer",
    "name": "Full-Stack Developer",
    "tagline": "End-to-end products, from schema to interface.",
-   "count": 31
+   "count": 33
   },
   {
    "id": "mobile-developer",
@@ -1707,7 +1711,7 @@
    "id": "devops-engineer",
    "name": "DevOps & Platform Engineer",
    "tagline": "Containers, images and reproducible environments.",
-   "count": 2
+   "count": 1
   },
   {
    "id": "systems-engineer",
@@ -2370,6 +2374,71 @@
    "signal": "flagship",
    "enrichedBy": "groq",
    "contentHash": "ff585db972e3d52f",
+   "primaryRole": "fullstack-developer"
+  },
+  {
+   "id": "piyush-mishra-00-portfolio",
+   "name": "Portfolio",
+   "owner": "PIYUSH-MISHRA-00",
+   "nameWithOwner": "PIYUSH-MISHRA-00/Portfolio",
+   "url": "https://github.com/PIYUSH-MISHRA-00/Portfolio",
+   "homepage": "https://piyush-mishra-00.github.io/Portfolio/",
+   "description": "https://piyush-mishra-00.github.io/Portfolio/",
+   "topics": [],
+   "languages": [
+    {
+     "name": "TypeScript",
+     "bytes": 70677,
+     "pct": 56.6
+    },
+    {
+     "name": "JavaScript",
+     "bytes": 47384,
+     "pct": 38
+    },
+    {
+     "name": "CSS",
+     "bytes": 6753,
+     "pct": 5.4
+    }
+   ],
+   "primaryLanguage": "TypeScript",
+   "license": null,
+   "stars": 0,
+   "forks": 0,
+   "commits": 299,
+   "createdAt": "2023-03-30T11:31:18Z",
+   "pushedAt": "2026-12-06T23:27:22Z",
+   "isArchived": false,
+   "isOrg": false,
+   "org": null,
+   "roles": [
+    "fullstack-developer",
+    "devops-engineer"
+   ],
+   "headline": "Self-maintaining developer portfolio site",
+   "what": "A static site that lists public repositories and displays recruiter-facing narratives. A GitHub Action scans the account, calls a free OpenAI-compatible model to write the narratives, and writes them to data/portfolio.json, which the site exports. Built with TypeScript, JavaScript, CSS and runs on Node.js in the Action runner.",
+   "why": "Keeps the portfolio current without manual edits, ensuring new work appears as soon as it is pushed.",
+   "impact": "Shows end-to-end automation of data collection, LLM integration, and static site generation in a production-ready workflow.",
+   "highlights": [
+    "GitHub Action fetches repos and writes JSON",
+    "LLM generates recruiter narratives",
+    "Command palette provides fuzzy project search",
+    "Role-first organization of projects"
+   ],
+   "tech": [
+    "TypeScript",
+    "JavaScript",
+    "CSS",
+    "GitHub Actions",
+    "GitHub CLI (gh)",
+    "OpenAI-compatible LLM APIs",
+    "Node.js",
+    "JSON"
+   ],
+   "signal": "flagship",
+   "enrichedBy": "ai",
+   "contentHash": "69034929e8eb37a4",
    "primaryRole": "fullstack-developer"
   },
   {
@@ -3639,71 +3708,6 @@
    "enrichedBy": "groq",
    "contentHash": "aa58391fd802a464",
    "primaryRole": "fullstack-developer"
-  },
-  {
-   "id": "piyush-mishra-00-portfolio",
-   "name": "Portfolio",
-   "owner": "PIYUSH-MISHRA-00",
-   "nameWithOwner": "PIYUSH-MISHRA-00/Portfolio",
-   "url": "https://github.com/PIYUSH-MISHRA-00/Portfolio",
-   "homepage": "https://piyush-mishra-00.github.io/Portfolio/",
-   "description": "https://piyush-mishra-00.github.io/Portfolio/",
-   "topics": [],
-   "languages": [
-    {
-     "name": "TypeScript",
-     "bytes": 70677,
-     "pct": 56.6
-    },
-    {
-     "name": "JavaScript",
-     "bytes": 47384,
-     "pct": 38
-    },
-    {
-     "name": "CSS",
-     "bytes": 6753,
-     "pct": 5.4
-    }
-   ],
-   "primaryLanguage": "TypeScript",
-   "license": null,
-   "stars": 0,
-   "forks": 0,
-   "commits": 298,
-   "createdAt": "2023-03-30T11:31:18Z",
-   "pushedAt": "2026-12-06T14:31:19Z",
-   "isArchived": false,
-   "isOrg": false,
-   "org": null,
-   "roles": [
-    "devops-engineer",
-    "automation-engineer"
-   ],
-   "headline": "Self-maintaining portfolio generator",
-   "what": "A service that reads every public, non-fork repository on the account, runs a GitHub Action to invoke a free LLM for recruiter-facing narratives, and writes the results to a JSON data file. The site statically exports that file using a TypeScript/JavaScript front-end with CSS styling.",
-   "why": "Keeps the developer’s portfolio up-to-date automatically, removing manual edits after each commit.",
-   "impact": "Shows ability to design CI pipelines that integrate external AI services for content automation.",
-   "highlights": [
-    "GitHub Action syncs repos nightly",
-    "LLM generates project narratives",
-    "Static site built from JSON data",
-    "Fuzzy-search command palette"
-   ],
-   "tech": [
-    "TypeScript",
-    "JavaScript",
-    "CSS",
-    "GitHub Actions",
-    "GitHub CLI",
-    "Node.js",
-    "npm",
-    "OpenAI-compatible LLM APIs"
-   ],
-   "signal": "solid",
-   "enrichedBy": "ai",
-   "contentHash": "a6d3391e2ff18c5b",
-   "primaryRole": "devops-engineer"
   },
   {
    "id": "ni-sh-a-char-touropedia",
@@ -6775,23 +6779,23 @@
    "forks": 0,
    "commits": 4,
    "createdAt": "2026-08-18T05:24:38Z",
-   "pushedAt": "2026-12-06T13:29:27Z",
+   "pushedAt": "2026-12-07T15:19:41Z",
    "isArchived": false,
    "isOrg": true,
    "org": "ni-sh-a-char",
    "roles": [
-    "ai-engineer",
-    "fullstack-developer"
+    "fullstack-developer",
+    "ai-engineer"
    ],
-   "headline": "Static site listing org repos with AI-generated summaries",
-   "what": "Provides a public page that lists every public repository in the ni-sh-a-char organization and shows an AI-written description for each. Built with plain HTML, CSS and JavaScript served via GitHub Pages; a daily GitHub Actions workflow regenerates a JSON snapshot and calls a free LLM to write summaries.",
-   "why": "Needed a zero-maintenance way to surface repository information and context without a custom backend.",
-   "impact": "Demonstrates integration of LLM APIs in CI pipelines and delivery of a client-side app without a build step.",
+   "headline": "Static organization website with AI-generated repo summaries",
+   "what": "A public site lists every repository in the organization and shows an AI-written description for each. It loads a pre-generated data/repos.json file and makes a single unauthenticated GitHub API request to add recent repos. The AI summaries are produced daily by a GitHub Actions workflow that calls a free LLM and writes the results back to the JSON file.",
+   "why": "Provides a browsable overview of the organization’s projects without manual documentation, keeping information up-to-date automatically.",
+   "impact": "Shows ability to combine static site delivery with CI-driven LLM integration on GitHub Pages.",
    "highlights": [
-    "AI-generated repo descriptions",
-    "GitHub Actions daily data refresh",
-    "Static site on GitHub Pages",
-    "Offline / rate-limit fallback"
+    "Fetches repo list via GitHub API",
+    "Generates AI summaries in GitHub Actions",
+    "Runs on GitHub Pages without bundler",
+    "Caches snapshot for offline or rate-limited access"
    ],
    "tech": [
     "JavaScript",
@@ -6800,13 +6804,12 @@
     "GitHub Pages",
     "GitHub Actions",
     "LLM API (Groq/OpenAI",
-    "JSON",
-    "Fetch API"
+    "JSON"
    ],
    "signal": "minor",
    "enrichedBy": "ai",
-   "contentHash": "2cbe2fe9aab84981",
-   "primaryRole": "ai-engineer"
+   "contentHash": "7f3b55e87a21c72a",
+   "primaryRole": "fullstack-developer"
   },
   {
    "id": "ni-sh-a-char-birthdaygreet",
