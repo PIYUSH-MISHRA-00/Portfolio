@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-07T17:13:46.917Z",
+ "syncedAt": "2026-12-08T05:44:13.740Z",
  "profile": {
   "login": "PIYUSH-MISHRA-00",
   "name": "PIYUSH MISHRA",
@@ -12,8 +12,8 @@
  },
  "stats": {
   "projects": 97,
-  "flagships": 16,
-  "commitsByMe": 4365,
+  "flagships": 15,
+  "commitsByMe": 4366,
   "stars": 69,
   "roles": 9,
   "orgs": 2,
@@ -1667,6 +1667,10 @@
    {
     "date": "2026-12-07",
     "contributionCount": 0
+   },
+   {
+    "date": "2026-12-08",
+    "contributionCount": 0
    }
   ]
  ],
@@ -2374,71 +2378,6 @@
    "signal": "flagship",
    "enrichedBy": "groq",
    "contentHash": "ff585db972e3d52f",
-   "primaryRole": "fullstack-developer"
-  },
-  {
-   "id": "piyush-mishra-00-portfolio",
-   "name": "Portfolio",
-   "owner": "PIYUSH-MISHRA-00",
-   "nameWithOwner": "PIYUSH-MISHRA-00/Portfolio",
-   "url": "https://github.com/PIYUSH-MISHRA-00/Portfolio",
-   "homepage": "https://piyush-mishra-00.github.io/Portfolio/",
-   "description": "https://piyush-mishra-00.github.io/Portfolio/",
-   "topics": [],
-   "languages": [
-    {
-     "name": "TypeScript",
-     "bytes": 70677,
-     "pct": 56.6
-    },
-    {
-     "name": "JavaScript",
-     "bytes": 47384,
-     "pct": 38
-    },
-    {
-     "name": "CSS",
-     "bytes": 6753,
-     "pct": 5.4
-    }
-   ],
-   "primaryLanguage": "TypeScript",
-   "license": null,
-   "stars": 0,
-   "forks": 0,
-   "commits": 299,
-   "createdAt": "2023-03-30T11:31:18Z",
-   "pushedAt": "2026-12-06T23:27:22Z",
-   "isArchived": false,
-   "isOrg": false,
-   "org": null,
-   "roles": [
-    "fullstack-developer",
-    "devops-engineer"
-   ],
-   "headline": "Self-maintaining developer portfolio site",
-   "what": "A static site that lists public repositories and displays recruiter-facing narratives. A GitHub Action scans the account, calls a free OpenAI-compatible model to write the narratives, and writes them to data/portfolio.json, which the site exports. Built with TypeScript, JavaScript, CSS and runs on Node.js in the Action runner.",
-   "why": "Keeps the portfolio current without manual edits, ensuring new work appears as soon as it is pushed.",
-   "impact": "Shows end-to-end automation of data collection, LLM integration, and static site generation in a production-ready workflow.",
-   "highlights": [
-    "GitHub Action fetches repos and writes JSON",
-    "LLM generates recruiter narratives",
-    "Command palette provides fuzzy project search",
-    "Role-first organization of projects"
-   ],
-   "tech": [
-    "TypeScript",
-    "JavaScript",
-    "CSS",
-    "GitHub Actions",
-    "GitHub CLI (gh)",
-    "OpenAI-compatible LLM APIs",
-    "Node.js",
-    "JSON"
-   ],
-   "signal": "flagship",
-   "enrichedBy": "ai",
-   "contentHash": "69034929e8eb37a4",
    "primaryRole": "fullstack-developer"
   },
   {
@@ -3707,6 +3646,71 @@
    "signal": "solid",
    "enrichedBy": "groq",
    "contentHash": "aa58391fd802a464",
+   "primaryRole": "fullstack-developer"
+  },
+  {
+   "id": "piyush-mishra-00-portfolio",
+   "name": "Portfolio",
+   "owner": "PIYUSH-MISHRA-00",
+   "nameWithOwner": "PIYUSH-MISHRA-00/Portfolio",
+   "url": "https://github.com/PIYUSH-MISHRA-00/Portfolio",
+   "homepage": "https://piyush-mishra-00.github.io/Portfolio/",
+   "description": "https://piyush-mishra-00.github.io/Portfolio/",
+   "topics": [],
+   "languages": [
+    {
+     "name": "TypeScript",
+     "bytes": 70677,
+     "pct": 56.6
+    },
+    {
+     "name": "JavaScript",
+     "bytes": 47384,
+     "pct": 38
+    },
+    {
+     "name": "CSS",
+     "bytes": 6753,
+     "pct": 5.4
+    }
+   ],
+   "primaryLanguage": "TypeScript",
+   "license": null,
+   "stars": 0,
+   "forks": 0,
+   "commits": 300,
+   "createdAt": "2023-03-30T11:31:18Z",
+   "pushedAt": "2026-12-07T17:13:47Z",
+   "isArchived": false,
+   "isOrg": false,
+   "org": null,
+   "roles": [
+    "fullstack-developer",
+    "devops-engineer"
+   ],
+   "headline": "Self-maintaining developer portfolio site",
+   "what": "A static site that displays a JSON-driven list of public repositories, organized by role. A GitHub Action scans the user’s public repos, invokes a free LLM to write recruiter-facing narratives, and writes the results to data/portfolio.json. The site is built with TypeScript, JavaScript and CSS and updates automatically via a repository-dispatch workflow.",
+   "why": "Keeps a developer’s portfolio current without manual edits, ensuring new work appears promptly for recruiters.",
+   "impact": "Demonstrates end-to-end automation of content generation, CI/CD pipelines, and full-stack web development.",
+   "highlights": [
+    "GitHub Action auto-generates project narratives",
+    "Role-first organization of projects",
+    "Fuzzy-search command palette (⌘K)",
+    "Live updates via repo-dispatch webhook"
+   ],
+   "tech": [
+    "TypeScript",
+    "JavaScript",
+    "CSS",
+    "GitHub Actions",
+    "Node.js",
+    "GitHub CLI",
+    "OpenAI-compatible LLM API",
+    "Static site export"
+   ],
+   "signal": "solid",
+   "enrichedBy": "ai",
+   "contentHash": "4b313feff934d87a",
    "primaryRole": "fullstack-developer"
   },
   {
