@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-09T02:44:41.029Z",
+ "syncedAt": "2026-12-09T19:06:56.116Z",
  "profile": {
   "login": "PIYUSH-MISHRA-00",
   "name": "PIYUSH MISHRA",
@@ -13,7 +13,7 @@
  "stats": {
   "projects": 97,
   "flagships": 16,
-  "commitsByMe": 4367,
+  "commitsByMe": 4368,
   "stars": 69,
   "roles": 9,
   "orgs": 2,
@@ -1707,7 +1707,7 @@
    "id": "fullstack-developer",
    "name": "Full-Stack Developer",
    "tagline": "End-to-end products, from schema to interface.",
-   "count": 32
+   "count": 33
   },
   {
    "id": "mobile-developer",
@@ -1719,7 +1719,7 @@
    "id": "devops-engineer",
    "name": "DevOps & Platform Engineer",
    "tagline": "Containers, images and reproducible environments.",
-   "count": 2
+   "count": 1
   },
   {
    "id": "systems-engineer",
@@ -2414,25 +2414,25 @@
    "license": null,
    "stars": 0,
    "forks": 0,
-   "commits": 301,
+   "commits": 302,
    "createdAt": "2023-03-30T11:31:18Z",
-   "pushedAt": "2026-12-08T05:44:14Z",
+   "pushedAt": "2026-12-09T02:44:42Z",
    "isArchived": false,
    "isOrg": false,
    "org": null,
    "roles": [
-    "devops-engineer",
-    "fullstack-developer"
+    "fullstack-developer",
+    "devops-engineer"
    ],
-   "headline": "Self-maintaining portfolio site generated via GitHub Actions",
-   "what": "A static portfolio site renders a JSON file produced by a GitHub Action. The Action scans all public, non-fork repositories authored by the user, calls a free LLM to create recruiter-facing narratives, and commits the output to data/portfolio.json. The front-end reads this file and displays projects in a role-first, searchable layout.",
-   "why": "It removes the need for manual portfolio updates and keeps project information synchronized with each repository push.",
-   "impact": "Demonstrates end-to-end automation of CI/CD pipelines and full-stack static site generation.",
+   "headline": "Self-maintaining portfolio site that auto-generates project narratives",
+   "what": "A static site reads every public, non-fork repository on the account, runs a GitHub Action that calls free LLM providers to write recruiter-facing narratives, and stores the output in data/portfolio.json. The site renders this JSON as a role-first project list with a command-palette search. It is built with TypeScript, JavaScript and CSS and uses the GitHub CLI for reliable API calls.",
+   "why": "Keeps a developer’s portfolio current without manual edits, reducing stale information and manual copy-pasting of project descriptions.",
+   "impact": "Demonstrates end-to-end automation of CI/CD, API integration, and dynamic content generation for a public web product.",
    "highlights": [
-    "GitHub Action fetches public repos",
-    "LLM writes recruiter narratives",
-    "Static site renders role-first view",
-    "Command palette with fuzzy search"
+    "GitHub Action fetches repos and triggers sync",
+    "LLM-generated recruiter narratives",
+    "Role-first project organization",
+    "Fuzzy search command palette"
    ],
    "tech": [
     "TypeScript",
@@ -2440,14 +2440,14 @@
     "CSS",
     "GitHub Actions",
     "GitHub CLI",
-    "npm",
     "OpenAI-compatible LLM APIs",
-    "GitHub API"
+    "npm",
+    "JSON"
    ],
    "signal": "flagship",
    "enrichedBy": "ai",
-   "contentHash": "c64555b74161dcab",
-   "primaryRole": "devops-engineer"
+   "contentHash": "96e9d7972b2e50d5",
+   "primaryRole": "fullstack-developer"
   },
   {
    "id": "piyush-mishra-00-anything",
@@ -6787,7 +6787,7 @@
    "forks": 0,
    "commits": 4,
    "createdAt": "2026-08-18T05:24:38Z",
-   "pushedAt": "2026-12-08T15:29:39Z",
+   "pushedAt": "2026-12-09T17:54:56Z",
    "isArchived": false,
    "isOrg": true,
    "org": "ni-sh-a-char",
@@ -6817,7 +6817,7 @@
    ],
    "signal": "minor",
    "enrichedBy": "ai",
-   "contentHash": "3ba93038fd524b70",
+   "contentHash": "cb4a8bee152455a1",
    "primaryRole": "fullstack-developer"
   },
   {
