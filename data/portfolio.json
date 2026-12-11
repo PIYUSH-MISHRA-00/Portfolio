@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-10T21:00:48.507Z",
+ "syncedAt": "2026-12-11T22:06:36.183Z",
  "profile": {
   "login": "PIYUSH-MISHRA-00",
   "name": "PIYUSH MISHRA",
@@ -13,7 +13,7 @@
  "stats": {
   "projects": 97,
   "flagships": 15,
-  "commitsByMe": 4369,
+  "commitsByMe": 4370,
   "stars": 69,
   "roles": 9,
   "orgs": 2,
@@ -1679,6 +1679,10 @@
    {
     "date": "2026-12-10",
     "contributionCount": 0
+   },
+   {
+    "date": "2026-12-11",
+    "contributionCount": 0
    }
   ]
  ],
@@ -1723,7 +1727,7 @@
    "id": "devops-engineer",
    "name": "DevOps & Platform Engineer",
    "tagline": "Containers, images and reproducible environments.",
-   "count": 2
+   "count": 1
   },
   {
    "id": "systems-engineer",
@@ -1735,7 +1739,7 @@
    "id": "automation-engineer",
    "name": "Automation Engineer",
    "tagline": "Scripts and pipelines that delete repetitive work.",
-   "count": 6
+   "count": 7
   }
  ],
  "orgs": [
@@ -3686,25 +3690,25 @@
    "license": null,
    "stars": 0,
    "forks": 0,
-   "commits": 303,
+   "commits": 304,
    "createdAt": "2023-03-30T11:31:18Z",
-   "pushedAt": "2026-12-09T19:06:57Z",
+   "pushedAt": "2026-12-10T21:00:49Z",
    "isArchived": false,
    "isOrg": false,
    "org": null,
    "roles": [
-    "devops-engineer",
-    "automation-engineer"
+    "automation-engineer",
+    "devops-engineer"
    ],
-   "headline": "Self-maintaining developer portfolio site",
-   "what": "A static site that lists public repositories and displays recruiter-facing narratives. A GitHub Action scans the account, calls a free-tier LLM to write the narratives, and writes them to data/portfolio.json, which the site renders. Built with TypeScript, JavaScript, CSS and orchestrated via GitHub Actions and the GitHub CLI.",
-   "why": "Keeps a developer portfolio current without manual edits, reducing maintenance overhead.",
-   "impact": "Shows end-to-end automation of content generation and CI/CD using GitHub Actions and LLM APIs.",
+   "headline": "Self-maintaining portfolio site generated via GitHub Actions",
+   "what": "A static site that displays project narratives drawn from the engineer’s public GitHub repositories. A GitHub Action queries the GitHub API, runs a free-tier LLM to write recruiter-facing summaries, and writes the results to data/portfolio.json, which the site renders with TypeScript and CSS. The site includes a command-palette fuzzy search and a role-first organization of projects.",
+   "why": "Keeps the portfolio current without manual edits, ensuring new work appears as soon as it is pushed. Reduces the overhead of maintaining separate documentation for each role.",
+   "impact": "Shows ability to design end-to-end automation pipelines that integrate CI, external AI services, and static site generation.",
    "highlights": [
-    "GitHub Action fetches repos and triggers LLM",
-    "LLM-generated narratives stored in JSON",
-    "Static site renders from data/portfolio.json",
-    "Command palette for fuzzy project search"
+    "GitHub Action scans public repos and updates JSON",
+    "LLM creates recruiter-focused narratives automatically",
+    "Role-first static site built with TypeScript",
+    "Fuzzy-search command palette for quick navigation"
    ],
    "tech": [
     "TypeScript",
@@ -3712,12 +3716,14 @@
     "CSS",
     "GitHub Actions",
     "GitHub CLI",
-    "OpenAI-compatible LLM APIs"
+    "Node.js",
+    "npm",
+    "OpenAI-compatible LLM API"
    ],
    "signal": "solid",
    "enrichedBy": "ai",
-   "contentHash": "bcaeee80f02ffa66",
-   "primaryRole": "devops-engineer"
+   "contentHash": "61aef7bcf8849c09",
+   "primaryRole": "automation-engineer"
   },
   {
    "id": "ni-sh-a-char-touropedia",
@@ -6789,37 +6795,36 @@
    "forks": 0,
    "commits": 4,
    "createdAt": "2026-08-18T05:24:38Z",
-   "pushedAt": "2026-12-10T19:40:49Z",
+   "pushedAt": "2026-12-11T20:52:04Z",
    "isArchived": false,
    "isOrg": true,
    "org": "ni-sh-a-char",
    "roles": [
-    "fullstack-developer",
-    "ai-engineer"
+    "fullstack-developer"
    ],
-   "headline": "Static site listing organization repos with AI-generated summaries",
-   "what": "A public website that lists every repository in the organization and shows an AI-written description for each. Built with plain HTML, CSS and JavaScript served from GitHub Pages; a daily GitHub Actions workflow regenerates a JSON snapshot and calls an LLM to write summaries, storing the API key in secrets.",
-   "why": "Provides an up-to-date, human-readable overview of the org’s projects without manual maintenance.",
-   "impact": "Shows integration of CI, LLM APIs, and client-side dynamic content without a framework.",
+   "headline": "Static site listing organization repositories",
+   "what": "A public website that reads a generated JSON file of the organization’s repositories and displays each with an AI-written summary. Built with plain HTML, CSS and JavaScript, it loads the JSON on page load and makes a single unauthenticated GitHub API request for newer data.",
+   "why": "Provides a single page view of all public repos with brief descriptions, reducing the need to navigate GitHub manually.",
+   "impact": "Shows ability to integrate client-side data fetching and simple CI-driven content generation.",
    "highlights": [
-    "Static site on GitHub Pages",
-    "Daily GitHub Actions workflow",
-    "LLM-generated repo summaries",
-    "Client-side fetch with offline fallback"
+    "Client-side fetch of repos.json and GitHub API",
+    "GitHub Actions workflow regenerates data daily",
+    "AI-generated repository summaries via LLM",
+    "Runs directly on GitHub Pages without a build step"
    ],
    "tech": [
-    "JavaScript",
     "HTML",
     "CSS",
+    "JavaScript",
+    "GitHub Pages",
     "GitHub Actions",
     "GitHub API",
-    "LLM (Groq/OpenAI compatible)",
-    "JSON",
-    "GitHub Pages"
+    "LLM",
+    "JSON"
    ],
    "signal": "minor",
    "enrichedBy": "ai",
-   "contentHash": "4100b8e1dca9fd9d",
+   "contentHash": "38c059173c2d4a95",
    "primaryRole": "fullstack-developer"
   },
   {
