@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-13T20:02:48.274Z",
+ "syncedAt": "2026-12-14T22:54:55.331Z",
  "profile": {
   "login": "PIYUSH-MISHRA-00",
   "name": "PIYUSH MISHRA",
@@ -13,16 +13,16 @@
  "stats": {
   "projects": 97,
   "flagships": 16,
-  "commitsByMe": 4372,
+  "commitsByMe": 4373,
   "stars": 69,
   "roles": 9,
   "orgs": 2,
   "yearsActive": 6,
-  "contributionsLastYear": 1628,
-  "totalCommitContributions": 931,
-  "totalIssueContributions": 56,
+  "contributionsLastYear": 1162,
+  "totalCommitContributions": 736,
+  "totalIssueContributions": 39,
   "totalPullRequestContributions": 0,
-  "privateContributions": 631,
+  "privateContributions": 377,
   "languages": [
    {
     "name": "Python",
@@ -1663,6 +1663,10 @@
    {
     "date": "2026-12-13",
     "contributionCount": 0
+   },
+   {
+    "date": "2026-12-14",
+    "contributionCount": 0
    }
   ]
  ],
@@ -1707,7 +1711,7 @@
    "id": "devops-engineer",
    "name": "DevOps & Platform Engineer",
    "tagline": "Containers, images and reproducible environments.",
-   "count": 1
+   "count": 2
   },
   {
    "id": "systems-engineer",
@@ -1719,7 +1723,7 @@
    "id": "automation-engineer",
    "name": "Automation Engineer",
    "tagline": "Scripts and pipelines that delete repetitive work.",
-   "count": 7
+   "count": 6
   }
  ],
  "orgs": [
@@ -2402,40 +2406,40 @@
    "license": null,
    "stars": 0,
    "forks": 0,
-   "commits": 306,
+   "commits": 307,
    "createdAt": "2023-03-30T11:31:18Z",
-   "pushedAt": "2026-12-12T20:52:47Z",
+   "pushedAt": "2026-12-13T20:02:49Z",
    "isArchived": false,
    "isOrg": false,
    "org": null,
    "roles": [
-    "automation-engineer",
-    "devops-engineer"
+    "devops-engineer",
+    "automation-engineer"
    ],
-   "headline": "Self-maintaining portfolio generator using GitHub Actions and LLMs",
-   "what": "A service reads every public, non-fork repository on the account, sends the metadata to a free LLM to create recruiter-facing narratives, and writes the results to data/portfolio.json. A static site imports that JSON and displays projects by role, with a command-palette search. It is implemented in TypeScript/JavaScript with CSS styling and runs via a GitHub Action that also caches results.",
-   "why": "Keeps a personal portfolio current automatically, removing the need for manual edits after each code change.",
-   "impact": "Shows ability to design CI/CD automation, integrate LLM APIs, and deliver a full-stack TypeScript web product.",
+   "headline": "Self-maintaining portfolio site generated via GitHub Actions and LLMs",
+   "what": "A static site that lists the engineer’s public repositories and displays LLM-written recruiter narratives. A GitHub Action scans the account, calls free OpenAI-compatible models, writes the output to data/portfolio.json, and the front-end renders it with TypeScript, JavaScript and CSS. The workflow runs on push or on a twice-daily schedule.",
+   "why": "Keeps the portfolio up-to-date automatically, removing manual edits after each repository change.",
+   "impact": "Shows end-to-end CI/CD automation, LLM integration, and front-end delivery in a single project.",
    "highlights": [
-    "GitHub Action fetches repo metadata",
-    "LLM-generated recruiter narratives",
-    "Static site built from JSON data",
-    "Command palette for fuzzy search"
+    "GitHub Action fetches repos and triggers sync",
+    "LLM-driven narrative generation per repository",
+    "Static site built from data/portfolio.json",
+    "Command palette with fuzzy search over projects"
    ],
    "tech": [
     "TypeScript",
     "JavaScript",
     "CSS",
     "GitHub Actions",
-    "GitHub CLI (gh)",
+    "GitHub CLI",
     "OpenAI-compatible LLM APIs",
     "Node.js",
-    "npm"
+    "Static site generation"
    ],
    "signal": "flagship",
    "enrichedBy": "ai",
-   "contentHash": "eb22c1d0bdb1ca1c",
-   "primaryRole": "automation-engineer"
+   "contentHash": "f48706b154182f33",
+   "primaryRole": "devops-engineer"
   },
   {
    "id": "piyush-mishra-00-anything",
@@ -6775,37 +6779,37 @@
    "forks": 0,
    "commits": 4,
    "createdAt": "2026-08-18T05:24:38Z",
-   "pushedAt": "2026-12-13T19:04:07Z",
+   "pushedAt": "2026-12-14T20:52:50Z",
    "isArchived": false,
    "isOrg": true,
    "org": "ni-sh-a-char",
    "roles": [
     "fullstack-developer",
-    "devops-engineer"
+    "ai-engineer"
    ],
    "headline": "Static organization website with AI-generated repo summaries",
-   "what": "A public site that lists every repository in the organisation and shows an AI-written description for each. Built with plain HTML, CSS and JavaScript served via GitHub Pages, it loads a pre-generated data/repos.json and makes a single unauthenticated GitHub API request for recent changes. A daily GitHub Actions workflow regenerates the JSON and invokes a free LLM to write summaries for updated repositories.",
-   "why": "Provides a self-updating overview of the organisation’s projects without manual maintenance, helping visitors understand each repo’s purpose.",
-   "impact": "Shows integration of CI/CD (GitHub Actions) with an LLM API to produce dynamic content in a static site.",
+   "what": "A public site that lists every repository in the ni sh a.char organisation and shows an AI-written breakdown of each project. It is served as plain HTML, CSS and JavaScript from GitHub Pages and refreshes its data daily via a GitHub Actions workflow that calls an LLM to generate summaries. The page loads a static snapshot and falls back gracefully if the API call is rate-limited or offline.",
+   "why": "Keeps the organization’s repository catalog up-to-date without manual editing, providing visitors quick insight into each project’s purpose.",
+   "impact": "Shows competence in wiring LLM APIs into CI pipelines and delivering dynamic content with a zero-bundle static stack.",
    "highlights": [
-    "Static HTML/CSS/JS, no build step",
-    "GitHub Actions workflow refreshes data daily",
-    "LLM generates repository summaries",
-    "Fallback to cached snapshot on rate-limit"
+    "AI-generated project descriptions",
+    "GitHub Actions data refresh workflow",
+    "No framework or build step",
+    "Graceful fallback on rate-limit"
    ],
    "tech": [
     "JavaScript",
     "HTML",
     "CSS",
-    "GitHub Pages",
     "GitHub Actions",
-    "REST API",
-    "LLM (Groq/OpenAI compatible)",
-    "JSON"
+    "GitHub Pages",
+    "LLM API (Groq/OpenAI",
+    "JSON",
+    "Fetch API"
    ],
    "signal": "minor",
    "enrichedBy": "ai",
-   "contentHash": "28a5fb9d35c63464",
+   "contentHash": "09d05a4ac3e8b241",
    "primaryRole": "fullstack-developer"
   },
   {
