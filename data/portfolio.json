@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-17T21:20:34.699Z",
+ "syncedAt": "2026-12-18T11:28:43.343Z",
  "profile": {
   "login": "PIYUSH-MISHRA-00",
   "name": "PIYUSH MISHRA",
@@ -12,8 +12,8 @@
  },
  "stats": {
   "projects": 97,
-  "flagships": 16,
-  "commitsByMe": 4378,
+  "flagships": 15,
+  "commitsByMe": 4379,
   "stars": 69,
   "roles": 9,
   "orgs": 2,
@@ -1679,6 +1679,10 @@
    {
     "date": "2026-12-17",
     "contributionCount": 0
+   },
+   {
+    "date": "2026-12-18",
+    "contributionCount": 0
    }
   ]
  ],
@@ -1723,7 +1727,7 @@
    "id": "devops-engineer",
    "name": "DevOps & Platform Engineer",
    "tagline": "Containers, images and reproducible environments.",
-   "count": 2
+   "count": 1
   },
   {
    "id": "systems-engineer",
@@ -1735,7 +1739,7 @@
    "id": "automation-engineer",
    "name": "Automation Engineer",
    "tagline": "Scripts and pipelines that delete repetitive work.",
-   "count": 6
+   "count": 7
   }
  ],
  "orgs": [
@@ -2387,71 +2391,6 @@
    "enrichedBy": "groq",
    "contentHash": "ff585db972e3d52f",
    "primaryRole": "fullstack-developer"
-  },
-  {
-   "id": "piyush-mishra-00-portfolio",
-   "name": "Portfolio",
-   "owner": "PIYUSH-MISHRA-00",
-   "nameWithOwner": "PIYUSH-MISHRA-00/Portfolio",
-   "url": "https://github.com/PIYUSH-MISHRA-00/Portfolio",
-   "homepage": "https://piyush-mishra-00.github.io/Portfolio/",
-   "description": "https://piyush-mishra-00.github.io/Portfolio/",
-   "topics": [],
-   "languages": [
-    {
-     "name": "TypeScript",
-     "bytes": 70677,
-     "pct": 56.6
-    },
-    {
-     "name": "JavaScript",
-     "bytes": 47384,
-     "pct": 38
-    },
-    {
-     "name": "CSS",
-     "bytes": 6753,
-     "pct": 5.4
-    }
-   ],
-   "primaryLanguage": "TypeScript",
-   "license": null,
-   "stars": 0,
-   "forks": 0,
-   "commits": 312,
-   "createdAt": "2023-03-30T11:31:18Z",
-   "pushedAt": "2026-12-17T11:47:17Z",
-   "isArchived": false,
-   "isOrg": false,
-   "org": null,
-   "roles": [
-    "devops-engineer",
-    "fullstack-developer"
-   ],
-   "headline": "Self-maintaining portfolio site generated via GitHub Actions",
-   "what": "A static portfolio site that automatically aggregates public repositories, generates recruiter-facing narratives with free LLM APIs, and updates on each push. A GitHub Action queries GitHub, invokes configurable AI providers, writes data/portfolio.json, and rebuilds the site using TypeScript and CSS.",
-   "why": "Manual updates to a portfolio are time-consuming; this service keeps the showcase current without developer intervention.",
-   "impact": "Shows end-to-end automation of data collection, AI-driven content creation, and CI/CD with GitHub Actions and TypeScript.",
-   "highlights": [
-    "GitHub Action fetches and filters repos",
-    "Free-tier LLM integration for narrative generation",
-    "Role-first project organization",
-    "Command palette with fuzzy search"
-   ],
-   "tech": [
-    "TypeScript",
-    "JavaScript",
-    "CSS",
-    "GitHub Actions",
-    "GitHub CLI",
-    "OpenAI-compatible LLM APIs",
-    "Node.js",
-    "npm"
-   ],
-   "signal": "flagship",
-   "enrichedBy": "ai",
-   "contentHash": "56e96f548858d793",
-   "primaryRole": "devops-engineer"
   },
   {
    "id": "piyush-mishra-00-anything",
@@ -3720,6 +3659,70 @@
    "enrichedBy": "groq",
    "contentHash": "aa58391fd802a464",
    "primaryRole": "fullstack-developer"
+  },
+  {
+   "id": "piyush-mishra-00-portfolio",
+   "name": "Portfolio",
+   "owner": "PIYUSH-MISHRA-00",
+   "nameWithOwner": "PIYUSH-MISHRA-00/Portfolio",
+   "url": "https://github.com/PIYUSH-MISHRA-00/Portfolio",
+   "homepage": "https://piyush-mishra-00.github.io/Portfolio/",
+   "description": "https://piyush-mishra-00.github.io/Portfolio/",
+   "topics": [],
+   "languages": [
+    {
+     "name": "TypeScript",
+     "bytes": 70677,
+     "pct": 56.6
+    },
+    {
+     "name": "JavaScript",
+     "bytes": 47384,
+     "pct": 38
+    },
+    {
+     "name": "CSS",
+     "bytes": 6753,
+     "pct": 5.4
+    }
+   ],
+   "primaryLanguage": "TypeScript",
+   "license": null,
+   "stars": 0,
+   "forks": 0,
+   "commits": 313,
+   "createdAt": "2023-03-30T11:31:18Z",
+   "pushedAt": "2026-12-17T21:20:35Z",
+   "isArchived": false,
+   "isOrg": false,
+   "org": null,
+   "roles": [
+    "automation-engineer",
+    "devops-engineer"
+   ],
+   "headline": "Self-maintaining portfolio site generated from GitHub repos",
+   "what": "A static site that lists public repositories and shows recruiter-focused narratives. A GitHub Action scans the user’s public repos, calls a free LLM to write project summaries, stores them in data/portfolio.json, and triggers a static export built with TypeScript and CSS. The site includes a role-first organization, command palette, and brief mode for recruiters.",
+   "why": "Manually updating a portfolio is time-consuming; the automation keeps the showcase current with each push. It also provides concise, AI-generated descriptions for recruiters.",
+   "impact": "Shows end-to-end automation of content generation, CI/CD pipelines, and static site production using TypeScript and GitHub Actions.",
+   "highlights": [
+    "GitHub Action scans repos and writes narratives",
+    "LLM-generated recruiter summaries",
+    "Role-first project organization",
+    "Command palette with fuzzy search"
+   ],
+   "tech": [
+    "TypeScript",
+    "JavaScript",
+    "CSS",
+    "GitHub Actions",
+    "GitHub CLI",
+    "OpenAI-compatible LLM APIs",
+    "npm"
+   ],
+   "signal": "solid",
+   "enrichedBy": "ai",
+   "contentHash": "a850c62600a61da2",
+   "primaryRole": "automation-engineer"
   },
   {
    "id": "ni-sh-a-char-touropedia",
@@ -6791,23 +6794,22 @@
    "forks": 0,
    "commits": 4,
    "createdAt": "2026-08-18T05:24:38Z",
-   "pushedAt": "2026-12-17T10:57:33Z",
+   "pushedAt": "2026-12-18T10:32:28Z",
    "isArchived": false,
    "isOrg": true,
    "org": "ni-sh-a-char",
    "roles": [
-    "fullstack-developer",
-    "ai-engineer"
+    "fullstack-developer"
    ],
-   "headline": "Static site listing organization repositories with AI-generated summaries",
-   "what": "A public website that lists every public repository in the organisation and shows an AI-written description for each. It is built with plain HTML, CSS and JavaScript served directly from GitHub Pages, fetching a pre-generated data/repos.json and optionally updating via a single unauthenticated GitHub API call. A daily GitHub Actions workflow regenerates the JSON and invokes an LLM to write summaries for changed repositories.",
-   "why": "Provides an automatically maintained overview of the organisation’s codebase without manual documentation effort.",
-   "impact": "Shows competence in client-side data handling combined with CI-driven AI content generation.",
+   "headline": "Static organization website with AI-generated repo summaries",
+   "what": "A public site that lists every organization repository and shows an AI-written description of each. Built with plain HTML, CSS and JavaScript; the page loads a pre-generated data/repos.json and makes a single unauthenticated GitHub API request for newer repos, falling back to the snapshot when offline or rate-limited. A daily GitHub Actions workflow regenerates the JSON and calls an LLM to write summaries.",
+   "why": "To give visitors an up-to-date overview of the organization’s projects without manual maintenance.",
+   "impact": "Shows integration of LLM calls in CI and delivery of a zero-build static site.",
    "highlights": [
-    "Vanilla JS static site",
-    "GitHub Actions daily data refresh",
-    "LLM-generated repo summaries",
-    "Offline and rate-limit fallback"
+    "AI-generated repo descriptions",
+    "Daily GitHub Actions data refresh",
+    "Static site with no bundler",
+    "Graceful offline fallback"
    ],
    "tech": [
     "JavaScript",
@@ -6815,13 +6817,12 @@
     "CSS",
     "GitHub Pages",
     "GitHub Actions",
-    "LLM API (Groq/OpenAI",
-    "JSON",
-    "GitHub API"
+    "GitHub API",
+    "LLM API"
    ],
    "signal": "minor",
    "enrichedBy": "ai",
-   "contentHash": "cdde9e21696fe6c9",
+   "contentHash": "e88741e2321393f5",
    "primaryRole": "fullstack-developer"
   },
   {
