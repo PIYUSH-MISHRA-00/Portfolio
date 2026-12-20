@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-20T10:56:30.552Z",
+ "syncedAt": "2026-12-20T20:37:47.497Z",
  "profile": {
   "login": "PIYUSH-MISHRA-00",
   "name": "PIYUSH MISHRA",
@@ -13,7 +13,7 @@
  "stats": {
   "projects": 97,
   "flagships": 15,
-  "commitsByMe": 4383,
+  "commitsByMe": 4384,
   "stars": 69,
   "roles": 9,
   "orgs": 2,
@@ -1707,7 +1707,7 @@
    "id": "devops-engineer",
    "name": "DevOps & Platform Engineer",
    "tagline": "Containers, images and reproducible environments.",
-   "count": 2
+   "count": 1
   },
   {
    "id": "systems-engineer",
@@ -1719,7 +1719,7 @@
    "id": "automation-engineer",
    "name": "Automation Engineer",
    "tagline": "Scripts and pipelines that delete repetitive work.",
-   "count": 6
+   "count": 7
   }
  ],
  "orgs": [
@@ -3670,40 +3670,40 @@
    "license": null,
    "stars": 0,
    "forks": 0,
-   "commits": 317,
+   "commits": 318,
    "createdAt": "2023-03-30T11:31:18Z",
-   "pushedAt": "2026-12-19T20:21:19Z",
+   "pushedAt": "2026-12-20T10:56:31Z",
    "isArchived": false,
    "isOrg": false,
    "org": null,
    "roles": [
-    "devops-engineer",
+    "automation-engineer",
     "fullstack-developer"
    ],
-   "headline": "Self-maintaining portfolio site generated from GitHub data",
-   "what": "A static site displays a JSON file of projects, organized by role. A GitHub Action scans public repositories, invokes a free-tier LLM to write recruiter-facing narratives, and writes the results to data/portfolio.json. The site is built with TypeScript, JavaScript and CSS and updates automatically via the workflow.",
-   "why": "Keeps a developer’s portfolio current without manual edits, reducing stale information and effort after each commit.",
-   "impact": "Shows automation of CI pipelines and dynamic content generation using GitHub Actions and TypeScript.",
+   "headline": "Self-maintaining portfolio site generated via GitHub Actions",
+   "what": "A static site that lists the engineer’s public repositories and displays AI-generated recruiter narratives. A GitHub Action scans public, non-fork repos, calls free LLM endpoints to write summaries, and writes the results to a JSON data file that the site renders. The site includes a role-first layout, fuzzy command-palette search, and a brief recruiter view.",
+   "why": "Keeps a professional portfolio up-to-date automatically, removing manual editing whenever a repository changes.",
+   "impact": "Demonstrates end-to-end automation of data collection, AI integration, and static site generation using GitHub Actions.",
    "highlights": [
-    "GitHub Action syncs repos to JSON",
-    "LLM writes recruiter narratives",
-    "Role-first project organization",
-    "Command palette for fuzzy search"
+    "GitHub Action scans repos and triggers on push",
+    "Free-tier LLM providers generate project narratives",
+    "Command-palette fuzzy search across projects",
+    "Role-first organization with live project counts"
    ],
    "tech": [
     "TypeScript",
     "JavaScript",
     "CSS",
     "GitHub Actions",
+    "Node.js",
     "GitHub CLI",
     "OpenAI-compatible LLM APIs",
-    "npm",
-    "static site export"
+    "npm"
    ],
    "signal": "solid",
    "enrichedBy": "ai",
-   "contentHash": "5990dd5a952891f5",
-   "primaryRole": "devops-engineer"
+   "contentHash": "8023dd26a2e76645",
+   "primaryRole": "automation-engineer"
   },
   {
    "id": "ni-sh-a-char-touropedia",
