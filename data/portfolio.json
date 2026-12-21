@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-20T20:37:47.497Z",
+ "syncedAt": "2026-12-21T13:12:06.355Z",
  "profile": {
   "login": "PIYUSH-MISHRA-00",
   "name": "PIYUSH MISHRA",
@@ -13,16 +13,16 @@
  "stats": {
   "projects": 97,
   "flagships": 15,
-  "commitsByMe": 4384,
+  "commitsByMe": 4385,
   "stars": 69,
   "roles": 9,
   "orgs": 2,
   "yearsActive": 6,
-  "contributionsLastYear": 1162,
-  "totalCommitContributions": 736,
-  "totalIssueContributions": 39,
+  "contributionsLastYear": 1032,
+  "totalCommitContributions": 665,
+  "totalIssueContributions": 35,
   "totalPullRequestContributions": 0,
-  "privateContributions": 377,
+  "privateContributions": 322,
   "languages": [
    {
     "name": "Python",
@@ -1663,6 +1663,10 @@
    {
     "date": "2026-12-20",
     "contributionCount": 0
+   },
+   {
+    "date": "2026-12-21",
+    "contributionCount": 0
    }
   ]
  ],
@@ -1707,7 +1711,7 @@
    "id": "devops-engineer",
    "name": "DevOps & Platform Engineer",
    "tagline": "Containers, images and reproducible environments.",
-   "count": 1
+   "count": 2
   },
   {
    "id": "systems-engineer",
@@ -1719,7 +1723,7 @@
    "id": "automation-engineer",
    "name": "Automation Engineer",
    "tagline": "Scripts and pipelines that delete repetitive work.",
-   "count": 7
+   "count": 6
   }
  ],
  "orgs": [
@@ -3670,40 +3674,40 @@
    "license": null,
    "stars": 0,
    "forks": 0,
-   "commits": 318,
+   "commits": 319,
    "createdAt": "2023-03-30T11:31:18Z",
-   "pushedAt": "2026-12-20T10:56:31Z",
+   "pushedAt": "2026-12-20T20:37:48Z",
    "isArchived": false,
    "isOrg": false,
    "org": null,
    "roles": [
-    "automation-engineer",
-    "fullstack-developer"
+    "devops-engineer",
+    "automation-engineer"
    ],
-   "headline": "Self-maintaining portfolio site generated via GitHub Actions",
-   "what": "A static site that lists the engineer’s public repositories and displays AI-generated recruiter narratives. A GitHub Action scans public, non-fork repos, calls free LLM endpoints to write summaries, and writes the results to a JSON data file that the site renders. The site includes a role-first layout, fuzzy command-palette search, and a brief recruiter view.",
-   "why": "Keeps a professional portfolio up-to-date automatically, removing manual editing whenever a repository changes.",
-   "impact": "Demonstrates end-to-end automation of data collection, AI integration, and static site generation using GitHub Actions.",
+   "headline": "Self-maintaining portfolio site with automated LLM narratives",
+   "what": "A static site built with TypeScript, JavaScript and CSS that displays projects from a generated JSON file. A GitHub Action scans public repositories, calls free OpenAI-compatible LLMs to write recruiter-facing narratives, caches results, and commits the data back to the repo on each push or on a schedule.",
+   "why": "Keeps the portfolio up-to-date without manual edits, ensuring new work appears instantly for recruiters.",
+   "impact": "Shows end-to-end CI/CD automation and LLM integration for content generation.",
    "highlights": [
-    "GitHub Action scans repos and triggers on push",
-    "Free-tier LLM providers generate project narratives",
-    "Command-palette fuzzy search across projects",
-    "Role-first organization with live project counts"
+    "GitHub Action syncs repos nightly",
+    "LLM-driven narrative generation",
+    "Role-first project organization",
+    "Command-palette fuzzy search"
    ],
    "tech": [
     "TypeScript",
     "JavaScript",
     "CSS",
     "GitHub Actions",
-    "Node.js",
     "GitHub CLI",
-    "OpenAI-compatible LLM APIs",
-    "npm"
+    "Node.js",
+    "npm",
+    "OpenAI-compatible LLM APIs"
    ],
    "signal": "solid",
    "enrichedBy": "ai",
-   "contentHash": "8023dd26a2e76645",
-   "primaryRole": "automation-engineer"
+   "contentHash": "011a2e6d5d5c0bf9",
+   "primaryRole": "devops-engineer"
   },
   {
    "id": "ni-sh-a-char-touropedia",
@@ -6775,7 +6779,7 @@
    "forks": 0,
    "commits": 4,
    "createdAt": "2026-08-18T05:24:38Z",
-   "pushedAt": "2026-12-20T10:08:14Z",
+   "pushedAt": "2026-12-21T11:48:38Z",
    "isArchived": false,
    "isOrg": true,
    "org": "ni-sh-a-char",
@@ -6784,14 +6788,14 @@
     "devops-engineer"
    ],
    "headline": "Static organization website with AI-generated repo summaries",
-   "what": "A public site lists every repository in the organization and shows an AI-written breakdown of each project. It is delivered as plain HTML, CSS and JavaScript with no framework or bundler, and a GitHub Actions workflow regenerates a JSON data file daily using an LLM API. The browser fetches the latest repo list from the GitHub API and falls back to the cached snapshot if offline or rate-limited.",
-   "why": "Keeps the organization’s repository catalog up-to-date automatically, removing manual editing of the site.",
-   "impact": "Shows ability to combine client-side rendering with CI-driven data generation and external LLM APIs in a static site.",
+   "what": "A site hosted on GitHub Pages lists every public repository in the organization and shows an AI-written description for each. It loads a pre-generated data/repos.json, then makes a single unauthenticated GitHub API request for newer repos, and a daily GitHub Actions workflow refreshes the JSON and calls an LLM to produce summaries.",
+   "why": "The organization needed an up-to-date public catalog of its projects without maintaining manual documentation.",
+   "impact": "Shows practical integration of client-side fetch, GitHub Actions, and LLM APIs in a zero-build static site.",
    "highlights": [
-    "AI-generated repo descriptions",
-    "GitHub Actions daily data refresh",
-    "Client-side GitHub API fetch",
-    "Zero build step"
+    "Client-side fetch of repos.json and GitHub API",
+    "Daily GitHub Actions workflow regenerates data",
+    "LLM API generates project summaries",
+    "Deployed as static site on GitHub Pages"
    ],
    "tech": [
     "JavaScript",
@@ -6800,11 +6804,12 @@
     "GitHub Pages",
     "GitHub Actions",
     "LLM API (Groq/OpenAI",
-    "JSON"
+    "JSON",
+    "fetch API"
    ],
    "signal": "minor",
    "enrichedBy": "ai",
-   "contentHash": "6b2c8f14670164c8",
+   "contentHash": "68be2404bd7ac4e4",
    "primaryRole": "fullstack-developer"
   },
   {
