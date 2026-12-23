@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-23T12:28:20.363Z",
+ "syncedAt": "2026-12-23T22:00:26.941Z",
  "profile": {
   "login": "PIYUSH-MISHRA-00",
   "name": "PIYUSH MISHRA",
@@ -13,7 +13,7 @@
  "stats": {
   "projects": 97,
   "flagships": 16,
-  "commitsByMe": 4389,
+  "commitsByMe": 4390,
   "stars": 69,
   "roles": 9,
   "orgs": 2,
@@ -2414,39 +2414,39 @@
    "license": null,
    "stars": 0,
    "forks": 0,
-   "commits": 323,
+   "commits": 324,
    "createdAt": "2023-03-30T11:31:18Z",
-   "pushedAt": "2026-12-22T22:09:37Z",
+   "pushedAt": "2026-12-23T12:28:21Z",
    "isArchived": false,
    "isOrg": false,
    "org": null,
    "roles": [
     "fullstack-developer",
-    "devops-engineer"
+    "automation-engineer"
    ],
    "headline": "Self-maintaining developer portfolio site",
-   "what": "A static site that displays a JSON-driven list of projects organized by role. A GitHub Action scans the user’s public, non-fork repositories, calls a free-tier LLM to write recruiter-facing narratives, and commits the result to data/portfolio.json. The site, built with TypeScript/JavaScript and CSS, renders the JSON as a searchable, role-first portfolio.",
-   "why": "Keeps a developer’s portfolio current without manual edits, reducing stale information and manual copy-pasting.",
-   "impact": "Shows automation of content pipelines and full-stack static site generation using TypeScript and GitHub Actions.",
+   "what": "A static site that displays a developer’s public repositories with recruiter-focused narratives. A GitHub Action queries GitHub, filters eligible repos, and calls a free OpenAI-compatible model to write the narratives, storing them in data/portfolio.json. The site reads this file and renders a role-first layout with a command-palette search.",
+   "why": "It removes the manual effort of updating a portfolio after each commit, ensuring the showcase stays current automatically.",
+   "impact": "Shows end-to-end automation of CI/CD, API integration, and full-stack TypeScript web development.",
    "highlights": [
-    "GitHub Action fetches public repos and writes JSON",
-    "LLM generates recruiter-facing narratives",
+    "GitHub Action syncs repos nightly",
+    "LLM generates recruiter narratives",
     "Role-first project organization",
-    "Command palette with fuzzy search"
+    "Fuzzy command-palette search"
    ],
    "tech": [
     "TypeScript",
     "JavaScript",
     "CSS",
-    "Node.js",
     "GitHub Actions",
     "GitHub CLI",
-    "OpenAI-compatible APIs",
+    "OpenAI-compatible LLM API",
+    "Node.js",
     "npm"
    ],
    "signal": "flagship",
    "enrichedBy": "ai",
-   "contentHash": "d2de875355d24e95",
+   "contentHash": "7f9e83a3ccbb6ae1",
    "primaryRole": "fullstack-developer"
   },
   {
