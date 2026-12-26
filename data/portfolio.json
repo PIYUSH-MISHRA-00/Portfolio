@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-26T11:47:44.744Z",
+ "syncedAt": "2026-12-26T20:59:29.513Z",
  "profile": {
   "login": "PIYUSH-MISHRA-00",
   "name": "PIYUSH MISHRA",
@@ -12,8 +12,8 @@
  },
  "stats": {
   "projects": 97,
-  "flagships": 16,
-  "commitsByMe": 4395,
+  "flagships": 15,
+  "commitsByMe": 4396,
   "stars": 69,
   "roles": 9,
   "orgs": 2,
@@ -1731,7 +1731,7 @@
    "id": "devops-engineer",
    "name": "DevOps & Platform Engineer",
    "tagline": "Containers, images and reproducible environments.",
-   "count": 1
+   "count": 2
   },
   {
    "id": "systems-engineer",
@@ -1743,7 +1743,7 @@
    "id": "automation-engineer",
    "name": "Automation Engineer",
    "tagline": "Scripts and pipelines that delete repetitive work.",
-   "count": 7
+   "count": 6
   }
  ],
  "orgs": [
@@ -2395,71 +2395,6 @@
    "enrichedBy": "groq",
    "contentHash": "ff585db972e3d52f",
    "primaryRole": "fullstack-developer"
-  },
-  {
-   "id": "piyush-mishra-00-portfolio",
-   "name": "Portfolio",
-   "owner": "PIYUSH-MISHRA-00",
-   "nameWithOwner": "PIYUSH-MISHRA-00/Portfolio",
-   "url": "https://github.com/PIYUSH-MISHRA-00/Portfolio",
-   "homepage": "https://piyush-mishra-00.github.io/Portfolio/",
-   "description": "https://piyush-mishra-00.github.io/Portfolio/",
-   "topics": [],
-   "languages": [
-    {
-     "name": "TypeScript",
-     "bytes": 70677,
-     "pct": 56.6
-    },
-    {
-     "name": "JavaScript",
-     "bytes": 47384,
-     "pct": 38
-    },
-    {
-     "name": "CSS",
-     "bytes": 6753,
-     "pct": 5.4
-    }
-   ],
-   "primaryLanguage": "TypeScript",
-   "license": null,
-   "stars": 0,
-   "forks": 0,
-   "commits": 329,
-   "createdAt": "2023-03-30T11:31:18Z",
-   "pushedAt": "2026-12-25T22:00:35Z",
-   "isArchived": false,
-   "isOrg": false,
-   "org": null,
-   "roles": [
-    "automation-engineer",
-    "fullstack-developer"
-   ],
-   "headline": "Self-maintaining developer portfolio site",
-   "what": "A static site that lists every public, non-fork repository authored by the owner and generates recruiter-facing narratives automatically. A GitHub Action queries GitHub, invokes a free-tier LLM to write the narratives, and commits the results to data/portfolio.json, which the site renders. Built with TypeScript, JavaScript, CSS and runs on Node.js via npm scripts.",
-   "why": "Manual portfolio updates are time-consuming; this automation keeps the portfolio current without developer intervention.",
-   "impact": "Shows end-to-end CI/CD automation, LLM integration, and static-site generation using modern web tooling.",
-   "highlights": [
-    "GitHub Action fetches public repos",
-    "LLM writes project narratives",
-    "Static site rendered from JSON",
-    "Command palette with fuzzy search"
-   ],
-   "tech": [
-    "TypeScript",
-    "JavaScript",
-    "CSS",
-    "GitHub Actions",
-    "GitHub CLI",
-    "OpenAI-compatible LLM APIs",
-    "Node.js",
-    "npm"
-   ],
-   "signal": "flagship",
-   "enrichedBy": "ai",
-   "contentHash": "fc7b9a7d76138e0d",
-   "primaryRole": "automation-engineer"
   },
   {
    "id": "piyush-mishra-00-anything",
@@ -3728,6 +3663,71 @@
    "enrichedBy": "groq",
    "contentHash": "aa58391fd802a464",
    "primaryRole": "fullstack-developer"
+  },
+  {
+   "id": "piyush-mishra-00-portfolio",
+   "name": "Portfolio",
+   "owner": "PIYUSH-MISHRA-00",
+   "nameWithOwner": "PIYUSH-MISHRA-00/Portfolio",
+   "url": "https://github.com/PIYUSH-MISHRA-00/Portfolio",
+   "homepage": "https://piyush-mishra-00.github.io/Portfolio/",
+   "description": "https://piyush-mishra-00.github.io/Portfolio/",
+   "topics": [],
+   "languages": [
+    {
+     "name": "TypeScript",
+     "bytes": 70677,
+     "pct": 56.6
+    },
+    {
+     "name": "JavaScript",
+     "bytes": 47384,
+     "pct": 38
+    },
+    {
+     "name": "CSS",
+     "bytes": 6753,
+     "pct": 5.4
+    }
+   ],
+   "primaryLanguage": "TypeScript",
+   "license": null,
+   "stars": 0,
+   "forks": 0,
+   "commits": 330,
+   "createdAt": "2023-03-30T11:31:18Z",
+   "pushedAt": "2026-12-26T11:47:45Z",
+   "isArchived": false,
+   "isOrg": false,
+   "org": null,
+   "roles": [
+    "devops-engineer",
+    "automation-engineer"
+   ],
+   "headline": "Self-maintaining portfolio site generated from public repositories",
+   "what": "A static site lists projects by role and pulls data from every public, non-fork repository the engineer authored. A GitHub Action runs nightly (or on push) to query GitHub, invoke a free OpenAI-compatible LLM to write recruiter-facing narratives, and writes the results to data/portfolio.json. The site is built with TypeScript, JavaScript and CSS from that JSON file.",
+   "why": "Keeps the portfolio current without manual edits, ensuring recruiters see up-to-date project descriptions automatically.",
+   "impact": "Shows automation of a content pipeline using GitHub Actions and LLM APIs.",
+   "highlights": [
+    "GitHub Action fetches repo metadata",
+    "LLM generates recruiter-facing narratives",
+    "Static site built with TypeScript/JS/CSS",
+    "Command palette provides fuzzy search"
+   ],
+   "tech": [
+    "TypeScript",
+    "JavaScript",
+    "CSS",
+    "GitHub Actions",
+    "GitHub CLI",
+    "OpenAI-compatible API",
+    "npm",
+    "JSON"
+   ],
+   "signal": "solid",
+   "enrichedBy": "ai",
+   "contentHash": "a05ff20b76563834",
+   "primaryRole": "devops-engineer"
   },
   {
    "id": "ni-sh-a-char-touropedia",
