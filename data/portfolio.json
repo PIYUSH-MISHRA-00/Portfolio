@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-27T11:54:40.288Z",
+ "syncedAt": "2026-12-27T21:30:30.464Z",
  "profile": {
   "login": "PIYUSH-MISHRA-00",
   "name": "PIYUSH MISHRA",
@@ -13,7 +13,7 @@
  "stats": {
   "projects": 97,
   "flagships": 16,
-  "commitsByMe": 4397,
+  "commitsByMe": 4398,
   "stars": 69,
   "roles": 9,
   "orgs": 2,
@@ -2402,9 +2402,9 @@
    "license": null,
    "stars": 0,
    "forks": 0,
-   "commits": 331,
+   "commits": 332,
    "createdAt": "2023-03-30T11:31:18Z",
-   "pushedAt": "2026-12-26T20:59:30Z",
+   "pushedAt": "2026-12-27T11:54:41Z",
    "isArchived": false,
    "isOrg": false,
    "org": null,
@@ -2412,15 +2412,15 @@
     "devops-engineer",
     "fullstack-developer"
    ],
-   "headline": "Self-maintaining portfolio site that auto-generates project narratives",
-   "what": "A static site reads every public, non-fork repository on the account, runs a GitHub Action that calls free LLM providers to write recruiter-facing narratives, and stores the result in data/portfolio.json. The site renders the JSON as a role-first project list with a command-palette search. It is built with TypeScript, JavaScript and CSS and orchestrated via npm scripts and the GitHub CLI.",
-   "why": "Manual updates to a portfolio are time-consuming; this tool keeps the showcase current automatically and presents projects by role for recruiters.",
-   "impact": "Shows ability to design CI/CD automation, integrate LLM APIs, and deliver a full-stack static web application.",
+   "headline": "Self-maintaining portfolio site generated via GitHub Actions and LLMs",
+   "what": "A static site that lists every public, non-fork repository authored by the user and generates recruiter-facing narratives automatically. A GitHub Action scans repositories, calls free OpenAI-compatible LLMs to write descriptions, and writes the results to data/portfolio.json, which the site renders. Built with TypeScript, JavaScript, CSS and runs on Node.js via npm scripts.",
+   "why": "Keeps the developer’s portfolio current without manual edits, reducing stale information and maintenance effort.",
+   "impact": "Shows end-to-end automation of content pipelines using CI/CD and LLM integration.",
    "highlights": [
-    "GitHub Action fetches repos and triggers sync",
-    "LLM-generated recruiter narratives",
-    "Role-first project organization",
-    "Command palette for fuzzy search"
+    "GitHub Action scans public repos",
+    "LLM generates recruiter narratives",
+    "Static site rendered from JSON data",
+    "Command palette provides fuzzy search"
    ],
    "tech": [
     "TypeScript",
@@ -2429,11 +2429,12 @@
     "GitHub Actions",
     "GitHub CLI",
     "OpenAI-compatible LLM APIs",
+    "Node.js",
     "npm"
    ],
    "signal": "flagship",
    "enrichedBy": "ai",
-   "contentHash": "68d709ef094c503b",
+   "contentHash": "2e2bbb9b608c8e2e",
    "primaryRole": "devops-engineer"
   },
   {
