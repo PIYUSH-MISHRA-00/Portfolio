@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-27T21:30:30.464Z",
+ "syncedAt": "2026-12-28T14:31:54.780Z",
  "profile": {
   "login": "PIYUSH-MISHRA-00",
   "name": "PIYUSH MISHRA",
@@ -13,16 +13,16 @@
  "stats": {
   "projects": 97,
   "flagships": 16,
-  "commitsByMe": 4398,
+  "commitsByMe": 4402,
   "stars": 69,
   "roles": 9,
   "orgs": 2,
   "yearsActive": 6,
-  "contributionsLastYear": 1032,
-  "totalCommitContributions": 665,
-  "totalIssueContributions": 35,
+  "contributionsLastYear": 867,
+  "totalCommitContributions": 577,
+  "totalIssueContributions": 20,
   "totalPullRequestContributions": 0,
-  "privateContributions": 322,
+  "privateContributions": 260,
   "languages": [
    {
     "name": "Python",
@@ -1663,6 +1663,10 @@
    {
     "date": "2026-12-27",
     "contributionCount": 0
+   },
+   {
+    "date": "2026-12-28",
+    "contributionCount": 3
    }
   ]
  ],
@@ -1726,7 +1730,7 @@
   {
    "login": "ni-sh-a-char",
    "projects": 40,
-   "commits": 3324,
+   "commits": 3327,
    "name": "ni_sh_a.char",
    "description": "Transforming Computing...!",
    "url": "https://github.com/ni-sh-a-char",
@@ -2098,25 +2102,25 @@
    "license": "NOASSERTION",
    "stars": 2,
    "forks": 0,
-   "commits": 28,
+   "commits": 31,
    "createdAt": "2026-03-15T13:07:19Z",
-   "pushedAt": "2026-08-17T09:39:41Z",
+   "pushedAt": "2026-12-28T10:34:50Z",
    "isArchived": false,
    "isOrg": true,
    "org": "ni-sh-a-char",
    "roles": [
     "ai-engineer",
-    "backend-engineer"
+    "fullstack-developer"
    ],
    "headline": "Deterministic cross-language runtime cognition platform for humans and AI agents",
-   "what": "Provides a canonical, graph-structured runtime model of web apps, desktop software, and backend services that yields identical SHA-256 hashes for the same input across Python, TypeScript, Dart, Java, and Kotlin SDKs. The system captures DOM events, state machines, and network traffic, then stores them in a deterministic intermediate representation that can be replayed or reconstructed. SDKs expose the model and cryptographic identity via Kaalka v5 encryption.",
-   "why": "Existing scrapers and automation tools cannot reliably handle dynamic, authenticated, and stateful software, making auditing and AI-driven interaction brittle. The platform enables reliable replay and reasoning for both human engineers and autonomous agents.",
-   "impact": "Shows ability to design and deliver a multi-SDK deterministic runtime system spanning five programming languages.",
+   "what": "It builds a runtime cognition layer that captures operational behavior of web apps, desktop software, and services as a canonical graph and assigns a bit-for-bit SHA-256 hash. Native SDKs in Python, TypeScript, Dart, Java and Kotlin generate identical hashes from the same inputs and support deterministic replay and state reconstruction. The platform encrypts session data with Kaalka v5 to allow authorized continuation without re-authentication.",
+   "why": "Existing scrapers and automation tools cannot reliably model dynamic, authenticated, and stateful software, limiting reproducibility for engineers and AI agents. The project provides a deterministic, cross-language foundation to inspect, replay, and reason about such systems.",
+   "impact": "Shows ability to architect and deliver a multi-language SDK ecosystem with deterministic hashing and secure session handling.",
    "highlights": [
-    "Deterministic SHA-256 graph hashes across languages",
+    "Deterministic SHA-256 state hashing across 5 languages",
     "SDKs for Python, TypeScript, Dart, Java, Kotlin",
-    "Authenticated session replay and continuation",
-    "Cross-language parity with Kaalka v5 encryption"
+    "Authenticated session replay without re-login",
+    "Graph-structured runtime model for AI agents"
    ],
    "tech": [
     "Python",
@@ -2126,11 +2130,11 @@
     "Kotlin",
     "SHA-256",
     "Kaalka v5 encryption",
-    "Graph IR"
+    "GitHub Pages"
    ],
    "signal": "flagship",
-   "enrichedBy": "groq",
-   "contentHash": "31452846d08f1b48",
+   "enrichedBy": "ai",
+   "contentHash": "31204d7c9fd147ab",
    "primaryRole": "ai-engineer"
   },
   {
@@ -2402,25 +2406,25 @@
    "license": null,
    "stars": 0,
    "forks": 0,
-   "commits": 332,
+   "commits": 333,
    "createdAt": "2023-03-30T11:31:18Z",
-   "pushedAt": "2026-12-27T11:54:41Z",
+   "pushedAt": "2026-12-27T21:30:31Z",
    "isArchived": false,
    "isOrg": false,
    "org": null,
    "roles": [
     "devops-engineer",
-    "fullstack-developer"
+    "automation-engineer"
    ],
-   "headline": "Self-maintaining portfolio site generated via GitHub Actions and LLMs",
-   "what": "A static site that lists every public, non-fork repository authored by the user and generates recruiter-facing narratives automatically. A GitHub Action scans repositories, calls free OpenAI-compatible LLMs to write descriptions, and writes the results to data/portfolio.json, which the site renders. Built with TypeScript, JavaScript, CSS and runs on Node.js via npm scripts.",
-   "why": "Keeps the developer’s portfolio current without manual edits, reducing stale information and maintenance effort.",
-   "impact": "Shows end-to-end automation of content pipelines using CI/CD and LLM integration.",
+   "headline": "Self-maintaining portfolio site that auto-generates project narratives",
+   "what": "A static site reads every public, non-fork repository on the account, runs a GitHub Action that invokes free LLM providers to write recruiter-facing narratives, and stores the result in data/portfolio.json. The site is built with TypeScript, JavaScript and CSS and exported as static HTML. The workflow uses the GitHub CLI for reliable API calls and supports a command-palette for fuzzy search.",
+   "why": "Manual updates to a portfolio are time-consuming; the project automates data collection and narrative creation to keep the page current without developer intervention.",
+   "impact": "Shows end-to-end CI/CD automation, LLM integration, and full-stack static-site delivery.",
    "highlights": [
-    "GitHub Action scans public repos",
-    "LLM generates recruiter narratives",
-    "Static site rendered from JSON data",
-    "Command palette provides fuzzy search"
+    "GitHub Action fetches repos and triggers sync",
+    "LLM-driven narrative generation",
+    "Role-first project organization",
+    "Command palette with fuzzy search"
    ],
    "tech": [
     "TypeScript",
@@ -2434,7 +2438,7 @@
    ],
    "signal": "flagship",
    "enrichedBy": "ai",
-   "contentHash": "2e2bbb9b608c8e2e",
+   "contentHash": "09c743123e8c80ce",
    "primaryRole": "devops-engineer"
   },
   {
@@ -6775,7 +6779,7 @@
    "forks": 0,
    "commits": 4,
    "createdAt": "2026-08-18T05:24:38Z",
-   "pushedAt": "2026-12-27T11:09:54Z",
+   "pushedAt": "2026-12-28T13:05:58Z",
    "isArchived": false,
    "isOrg": true,
    "org": "ni-sh-a-char",
@@ -6783,15 +6787,15 @@
     "fullstack-developer",
     "ai-engineer"
    ],
-   "headline": "Static site showing organization repos with AI-generated summaries",
-   "what": "The site lists every public repository in the organization and displays an AI-written description for each. It is served as plain HTML, CSS and JavaScript from GitHub Pages, with a daily GitHub Actions workflow that regenerates a JSON data file and calls an LLM to write new summaries. The browser loads the snapshot instantly and falls back to the cached data if the API call fails or the user is offline.",
-   "why": "It provides a single, always-up-to-date overview of the organization’s projects without requiring a build step or server-side rendering.",
-   "impact": "Demonstrates ability to integrate serverless CI workflows with client-side rendering and LLM APIs.",
+   "headline": "Static organization website with AI-generated repo summaries",
+   "what": "A public site lists every repository in the organisation and shows an AI-written description for each. The page is plain HTML, CSS and JavaScript served directly from GitHub Pages; it loads a pre-generated data/repos.json and then makes a single unauthenticated GitHub API call to add any new repos. A daily GitHub Actions workflow calls an LLM to write summaries for changed repositories and updates the JSON file.",
+   "why": "Provides an up-to-date, human-readable catalog of the org’s projects without requiring a build pipeline or manual documentation.",
+   "impact": "Shows ability to combine client-side API consumption with CI-driven LLM integration on a static hosting platform.",
    "highlights": [
-    "Static site with no build tooling",
-    "GitHub Actions workflow refreshes data daily",
-    "LLM-driven summary generation via secret API key",
-    "Graceful offline fallback using cached JSON"
+    "Fetches repo list via GitHub API",
+    "Generates AI summaries in CI workflow",
+    "Runs on GitHub Pages without bundler",
+    "Falls back to cached data on rate-limit"
    ],
    "tech": [
     "JavaScript",
@@ -6799,12 +6803,13 @@
     "CSS",
     "GitHub Pages",
     "GitHub Actions",
-    "LLM API (Groq/OpenAI",
+    "GitHub API",
+    "LLM (Groq/OpenAI compatible)",
     "JSON"
    ],
    "signal": "minor",
    "enrichedBy": "ai",
-   "contentHash": "f8032033b423e259",
+   "contentHash": "a16ec5c1e958e68c",
    "primaryRole": "fullstack-developer"
   },
   {
