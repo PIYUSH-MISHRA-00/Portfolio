@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-30T12:57:47.749Z",
+ "syncedAt": "2026-12-30T22:50:06.650Z",
  "profile": {
   "login": "PIYUSH-MISHRA-00",
   "name": "PIYUSH MISHRA",
@@ -13,16 +13,16 @@
  "stats": {
   "projects": 97,
   "flagships": 16,
-  "commitsByMe": 4406,
+  "commitsByMe": 4407,
   "stars": 69,
   "roles": 9,
   "orgs": 2,
   "yearsActive": 6,
-  "contributionsLastYear": 911,
+  "contributionsLastYear": 912,
   "totalCommitContributions": 577,
   "totalIssueContributions": 20,
   "totalPullRequestContributions": 0,
-  "privateContributions": 304,
+  "privateContributions": 305,
   "languages": [
    {
     "name": "Python",
@@ -1674,7 +1674,7 @@
    },
    {
     "date": "2026-12-30",
-    "contributionCount": 0
+    "contributionCount": 1
    }
   ]
  ],
@@ -1707,7 +1707,7 @@
    "id": "fullstack-developer",
    "name": "Full-Stack Developer",
    "tagline": "End-to-end products, from schema to interface.",
-   "count": 33
+   "count": 32
   },
   {
    "id": "mobile-developer",
@@ -1731,7 +1731,7 @@
    "id": "automation-engineer",
    "name": "Automation Engineer",
    "tagline": "Scripts and pipelines that delete repetitive work.",
-   "count": 6
+   "count": 7
   }
  ],
  "orgs": [
@@ -2414,40 +2414,40 @@
    "license": null,
    "stars": 0,
    "forks": 0,
-   "commits": 337,
+   "commits": 338,
    "createdAt": "2023-03-30T11:31:18Z",
-   "pushedAt": "2026-12-29T22:46:14Z",
+   "pushedAt": "2026-12-30T12:57:49Z",
    "isArchived": false,
    "isOrg": false,
    "org": null,
    "roles": [
-    "fullstack-developer",
+    "automation-engineer",
     "devops-engineer"
    ],
-   "headline": "Self-maintaining developer portfolio site",
-   "what": "A static site displays recruiter-facing narratives for every public repository. A GitHub Action scans the account, filters repos, calls free LLM providers to generate the narratives, and writes them to data/portfolio.json. The site, built with TypeScript, JavaScript and CSS, is published via GitHub Pages.",
-   "why": "Keeps a developer portfolio current without manual edits, ensuring new work appears automatically.",
-   "impact": "Shows end-to-end automation of CI/CD, LLM integration, and front-end delivery in a single project.",
+   "headline": "Self-maintaining portfolio site that auto-generates project narratives",
+   "what": "A static site reads every public, non-fork repository from the user’s GitHub account, extracts metadata, and writes recruiter-facing narratives to data/portfolio.json. A GitHub Action runs the sync, invoking free OpenAI-compatible LLM providers to draft the narratives, then the site exports the JSON as a static HTML/JS portfolio. The implementation uses TypeScript, JavaScript, CSS and the GitHub CLI for reliable API calls.",
+   "why": "Manual updates to a portfolio are time-consuming and error-prone; the project automates content collection and narrative creation to keep the showcase current without developer intervention.",
+   "impact": "Shows end-to-end automation of CI/CD pipelines, LLM integration, and full-stack static site delivery.",
    "highlights": [
-    "GitHub Action scans repos and writes narratives",
-    "LLM-driven content generation",
+    "GitHub Action fetches repos and updates JSON",
+    "LLM-driven narrative generation",
     "Role-first project organization",
-    "Command palette for fuzzy search"
+    "Command palette with fuzzy search"
    ],
    "tech": [
     "TypeScript",
     "JavaScript",
     "CSS",
     "GitHub Actions",
-    "GitHub Pages",
+    "GitHub CLI",
+    "OpenAI-compatible LLM APIs",
     "Node.js",
-    "LLM APIs (OpenAI-compatible)",
-    "gh CLI"
+    "npm"
    ],
    "signal": "flagship",
    "enrichedBy": "ai",
-   "contentHash": "16af568d08d39995",
-   "primaryRole": "fullstack-developer"
+   "contentHash": "7c2195b0d9d41297",
+   "primaryRole": "automation-engineer"
   },
   {
    "id": "piyush-mishra-00-anything",
