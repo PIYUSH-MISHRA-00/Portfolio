@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-29T22:46:13.648Z",
+ "syncedAt": "2026-12-30T12:57:47.749Z",
  "profile": {
   "login": "PIYUSH-MISHRA-00",
   "name": "PIYUSH MISHRA",
@@ -13,7 +13,7 @@
  "stats": {
   "projects": 97,
   "flagships": 16,
-  "commitsByMe": 4405,
+  "commitsByMe": 4406,
   "stars": 69,
   "roles": 9,
   "orgs": 2,
@@ -1671,6 +1671,10 @@
    {
     "date": "2026-12-29",
     "contributionCount": 44
+   },
+   {
+    "date": "2026-12-30",
+    "contributionCount": 0
    }
   ]
  ],
@@ -2410,9 +2414,9 @@
    "license": null,
    "stars": 0,
    "forks": 0,
-   "commits": 336,
+   "commits": 337,
    "createdAt": "2023-03-30T11:31:18Z",
-   "pushedAt": "2026-12-29T13:42:10Z",
+   "pushedAt": "2026-12-29T22:46:14Z",
    "isArchived": false,
    "isOrg": false,
    "org": null,
@@ -2420,29 +2424,29 @@
     "fullstack-developer",
     "devops-engineer"
    ],
-   "headline": "Self-maintaining portfolio site that auto-generates project narratives",
-   "what": "A static site reads every public, non-fork repository in the account, runs a GitHub Action that calls a free LLM to write recruiter-facing narratives, and stores the result in data/portfolio.json. The site is built with TypeScript, JavaScript and CSS and exported as static HTML. Local sync uses the GitHub CLI to handle transient API errors.",
-   "why": "Keeps a developer’s portfolio current without manual edits, reducing drift between code activity and public presentation.",
-   "impact": "Shows end-to-end automation of content generation, CI/CD, and AI integration in a production-ready web app.",
+   "headline": "Self-maintaining developer portfolio site",
+   "what": "A static site displays recruiter-facing narratives for every public repository. A GitHub Action scans the account, filters repos, calls free LLM providers to generate the narratives, and writes them to data/portfolio.json. The site, built with TypeScript, JavaScript and CSS, is published via GitHub Pages.",
+   "why": "Keeps a developer portfolio current without manual edits, ensuring new work appears automatically.",
+   "impact": "Shows end-to-end automation of CI/CD, LLM integration, and front-end delivery in a single project.",
    "highlights": [
-    "GitHub Action fetches repos and triggers sync",
-    "LLM creates recruiter-facing narratives",
-    "Static site generated from data/portfolio.json",
-    "Command palette with fuzzy search"
+    "GitHub Action scans repos and writes narratives",
+    "LLM-driven content generation",
+    "Role-first project organization",
+    "Command palette for fuzzy search"
    ],
    "tech": [
     "TypeScript",
     "JavaScript",
     "CSS",
     "GitHub Actions",
-    "GitHub CLI",
+    "GitHub Pages",
     "Node.js",
-    "npm",
-    "OpenAI-compatible LLM APIs"
+    "LLM APIs (OpenAI-compatible)",
+    "gh CLI"
    ],
    "signal": "flagship",
    "enrichedBy": "ai",
-   "contentHash": "39193f69bf1ee3b1",
+   "contentHash": "16af568d08d39995",
    "primaryRole": "fullstack-developer"
   },
   {
@@ -6783,22 +6787,23 @@
    "forks": 0,
    "commits": 4,
    "createdAt": "2026-08-18T05:24:38Z",
-   "pushedAt": "2026-12-29T12:32:05Z",
+   "pushedAt": "2026-12-30T11:52:52Z",
    "isArchived": false,
    "isOrg": true,
    "org": "ni-sh-a-char",
    "roles": [
-    "fullstack-developer"
+    "fullstack-developer",
+    "devops-engineer"
    ],
    "headline": "Static organization website with AI-generated repo summaries",
-   "what": "A public site that lists every repository in the ni-sh-a-char organisation and shows an AI-written description of each. Built with plain HTML, CSS and JavaScript that loads a pre-generated data/repos.json and makes a single unauthenticated GitHub API call for recent changes. A GitHub Actions workflow runs daily, invokes an LLM to refresh the JSON when repo metadata changes.",
-   "why": "Keeps the organisation’s repository catalog up-to-date automatically, removing manual documentation effort.",
-   "impact": "Shows practical integration of CI/CD, LLM APIs, and client-side data handling in a zero-build static site.",
+   "what": "Provides a public site that lists every public repository in the organisation and shows AI-written summaries of each. The page is static HTML/CSS/JS served via GitHub Pages and fetches a snapshot from data/repos.json, then optionally calls the GitHub API for recent updates. A daily GitHub Actions workflow regenerates the JSON and invokes an LLM to write summaries.",
+   "why": "Needed a simple, maintainable way to surface the organisation’s projects with contextual information without a build pipeline.",
+   "impact": "Demonstrates ability to integrate CI workflows, LLM APIs, and client-side data fetching in a zero-bundle static site.",
    "highlights": [
-    "AI-generated repository descriptions",
-    "GitHub Actions workflow for daily JSON refresh",
-    "Client-side fetch with offline fallback",
-    "No framework or bundler required"
+    "Daily GitHub Actions workflow",
+    "LLM-generated repository summaries",
+    "Static site on GitHub Pages",
+    "Graceful offline fallback"
    ],
    "tech": [
     "JavaScript",
@@ -6806,11 +6811,13 @@
     "CSS",
     "GitHub Pages",
     "GitHub Actions",
-    "LLM API (Groq/OpenAI"
+    "LLM API (Groq/OpenAI)",
+    "JSON",
+    "GitHub API"
    ],
    "signal": "minor",
    "enrichedBy": "ai",
-   "contentHash": "cd6ccb5ae735d31e",
+   "contentHash": "b6905c72699795e7",
    "primaryRole": "fullstack-developer"
   },
   {
