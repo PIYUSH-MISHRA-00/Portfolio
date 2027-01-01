@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-31T22:43:43.783Z",
+ "syncedAt": "2027-01-01T13:47:58.924Z",
  "profile": {
   "login": "PIYUSH-MISHRA-00",
   "name": "PIYUSH MISHRA",
@@ -13,11 +13,11 @@
  "stats": {
   "projects": 97,
   "flagships": 15,
-  "commitsByMe": 4409,
-  "stars": 69,
+  "commitsByMe": 4410,
+  "stars": 70,
   "roles": 9,
   "orgs": 2,
-  "yearsActive": 6,
+  "yearsActive": 7,
   "contributionsLastYear": 912,
   "totalCommitContributions": 577,
   "totalIssueContributions": 20,
@@ -1679,6 +1679,10 @@
    {
     "date": "2026-12-31",
     "contributionCount": 0
+   },
+   {
+    "date": "2027-01-01",
+    "contributionCount": 0
    }
   ]
  ],
@@ -1910,7 +1914,7 @@
    "primaryLanguage": "Python",
    "license": "NOASSERTION",
    "stars": 5,
-   "forks": 3,
+   "forks": 4,
    "commits": 172,
    "createdAt": "2022-06-02T10:37:21Z",
    "pushedAt": "2026-08-28T17:38:13Z",
@@ -3686,9 +3690,9 @@
    "license": null,
    "stars": 0,
    "forks": 0,
-   "commits": 340,
+   "commits": 341,
    "createdAt": "2023-03-30T11:31:18Z",
-   "pushedAt": "2026-12-31T13:16:21Z",
+   "pushedAt": "2026-12-31T22:43:44Z",
    "isArchived": false,
    "isOrg": false,
    "org": null,
@@ -3718,7 +3722,7 @@
    ],
    "signal": "solid",
    "enrichedBy": "ai",
-   "contentHash": "cae91d7764f667df",
+   "contentHash": "0a55056b7afd6fa7",
    "primaryRole": "fullstack-developer"
   },
   {
@@ -6214,7 +6218,7 @@
    ],
    "primaryLanguage": "Dart",
    "license": "NOASSERTION",
-   "stars": 3,
+   "stars": 4,
    "forks": 0,
    "commits": 3,
    "createdAt": "2026-02-22T17:10:11Z",
@@ -6791,23 +6795,23 @@
    "forks": 0,
    "commits": 4,
    "createdAt": "2026-08-18T05:24:38Z",
-   "pushedAt": "2026-12-31T12:18:46Z",
+   "pushedAt": "2027-01-01T12:48:35Z",
    "isArchived": false,
    "isOrg": true,
    "org": "ni-sh-a-char",
    "roles": [
     "fullstack-developer",
-    "ai-engineer"
+    "devops-engineer"
    ],
-   "headline": "Static site listing organization repositories with AI-generated summaries",
-   "what": "A public site that displays every public repository in the organisation, showing an AI-written description for each. It loads a pre-generated data/repos.json, then makes a single unauthenticated GitHub API request for newer repos, falling back to the snapshot if offline. Summaries are created in a daily GitHub Actions workflow that calls a free LLM API; the site is pure HTML, CSS and JavaScript with no framework or bundler.",
-   "why": "Keeps the organisation’s project catalog up-to-date and readable without manual maintenance.",
-   "impact": "Shows integration of CI/CD, external APIs, and LLM services in a static-site deployment.",
+   "headline": "Static organization website listing repos with AI-generated summaries",
+   "what": "It displays every public repository in the organisation and shows an AI-written description of each. The site is pure HTML, CSS and JavaScript served from GitHub Pages, with a daily GitHub Actions workflow that refreshes a JSON snapshot and calls an LLM to generate new summaries. The browser loads the snapshot instantly and makes a single unauthenticated GitHub API request for recent changes.",
+   "why": "The organisation needed a low-maintenance public page that kept repository information up to date without a build pipeline or server side rendering.",
+   "impact": "Demonstrates ability to combine static site techniques with CI-driven data pipelines and LLM integration.",
    "highlights": [
-    "Fetches repo list via GitHub API",
-    "Generates AI summaries in CI",
-    "Runs on GitHub Pages without build step",
-    "Caches snapshot for offline or rate-limited access"
+    "Static site hosted on GitHub Pages",
+    "Daily GitHub Actions workflow to refresh data",
+    "LLM-driven generation of repository summaries",
+    "Graceful fallback when API rate-limited or offline"
    ],
    "tech": [
     "JavaScript",
@@ -6815,12 +6819,12 @@
     "CSS",
     "GitHub Pages",
     "GitHub Actions",
-    "GitHub API",
-    "LLM API (Groq/OpenAI"
+    "LLM API (Groq/OpenAI",
+    "JSON"
    ],
    "signal": "minor",
    "enrichedBy": "ai",
-   "contentHash": "6dbd3c58a8b0d87a",
+   "contentHash": "f4e3acdc15967a24",
    "primaryRole": "fullstack-developer"
   },
   {
